@@ -1,7 +1,147 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 43,
+  "count": 44,
   "entries": [
+    {
+      "slug": "627-12-12-heraclius-routs-the-persians-at-nineveh",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Heraclius Routs the Persians at Nineveh and Khosrow II Falls",
+      "dek": "On 12 December 627 Heraclius breaks a Persian army near Nineveh and its general dies. Ten weeks later Khosrow II's nobles depose him, and the last Roman–Persian war ends.",
+      "date": "627-12-12",
+      "year": 627,
+      "location": "Nineveh",
+      "coords": [
+        36.3594,
+        43.1528
+      ],
+      "severity": 3,
+      "card": "dispatches/627-12-12-heraclius-routs-the-persians-at-nineveh/card.png",
+      "art": "dispatches/627-12-12-heraclius-routs-the-persians-at-nineveh/art.jpg",
+      "pair": {
+        "left_label": "Heraclius Said",
+        "left": "Heraclius said, in a dispatch read in Hagia Sophia on 15 May 628, that God had cast down the arrogant Chosroes, opponent of God, for blaspheming Christ and the Virgin.",
+        "right_label": "Khosrow Said",
+        "right": "Khosrow said, in al-Tabari's account of his answer to his son, that after God a king of kings rests on money and soldiers, and that his hoard guarded a realm ringed by enemies."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Both kings claimed God's favour and both squeezed their subjects to pay for armies; at stake was who would tax Syria, Egypt and Mesopotamia: Constantinople or Ctesiphon."
+      },
+      "tags": [
+        "nineveh",
+        "mosul",
+        "constantinople",
+        "ctesiphon",
+        "dastagird",
+        "heraclius",
+        "khosrow-ii",
+        "kavad-ii",
+        "rhahzadh",
+        "byzantine-empire",
+        "sasanian-empire",
+        "roman-persian-wars",
+        "true-cross",
+        "war-finance",
+        "7th-century"
+      ],
+      "sources": [
+        {
+          "title": "Battle of Nineveh (627)",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627)",
+          "role": "origin"
+        },
+        {
+          "title": "Battle of Nineveh (627)",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Battle_of_Nineveh_(627)",
+          "role": "origin"
+        },
+        {
+          "title": "Chronicon Paschale 284–628 AD, trans. Michael and Mary Whitby (entry for 628: Heraclius' victory dispatch)",
+          "outlet": "Internet Archive",
+          "url": "https://archive.org/stream/chronicon-p/chronicon-paschale-284-628_djvu.txt",
+          "role": "origin"
+        },
+        {
+          "title": "Paschal Chronicle s.a. 628: Heraclius' victory dispatch (record E07981)",
+          "outlet": "The Cult of Saints, University of Oxford",
+          "url": "https://csla.history.ox.ac.uk/record.php?recid=E07981",
+          "role": "origin"
+        },
+        {
+          "title": "Al-Tabari, Tarikh al-rusul wa-l-muluk, vol. 2, pp. 222–227: Khosrow's reply to Shiruyah (Arabic)",
+          "outlet": "Madrasa Feqahat Library",
+          "url": "https://lib.eshia.ir/40077/2/225",
+          "role": "origin"
+        },
+        {
+          "title": "Byzantine–Sasanian War of 602–628",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "role": "context"
+        },
+        {
+          "title": "Byzantine–Sasanian War of 602–628",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "role": "context"
+        },
+        {
+          "title": "Khosrow II",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Khosrow_II",
+          "role": "context"
+        },
+        {
+          "title": "Kavad II",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kavad_II",
+          "role": "context"
+        },
+        {
+          "title": "Rhahzadh",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rhahzadh",
+          "role": "context"
+        },
+        {
+          "title": "Battle of the Yarmuk",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk",
+          "role": "context"
+        },
+        {
+          "title": "Battle of al-Qadisiyyah",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_al-Qadisiyyah",
+          "role": "context"
+        },
+        {
+          "title": "Zeev Rubin, The Financial Affairs of the Sasanian Kingdom under Khusrow II (e-Sasanika 17)",
+          "outlet": "University of California, Irvine",
+          "url": "https://bpb-us-e2.wpmucdn.com/sites.uci.edu/dist/c/347/files/2020/01/e-sasanika18-Zeev-Rubin.pdf",
+          "role": "context"
+        },
+        {
+          "title": "Piero della Francesca, Battle between Heraclius and Chosroes (Arezzo, c. 1452–1466)",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_021.jpg",
+          "role": "side"
+        },
+        {
+          "title": "Robinet Testard, Battle of Nineveh, BnF Fr. 2824 f. 1r (c. 1480–1490)",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Histoire_de_la_guerre_sainte_de_Guilaume_de_Tyr_-_BNF_Fr2824_f1r_(bataille_de_Ninive).jpg",
+          "role": "side"
+        }
+      ],
+      "path": "dispatches/627-12-12-heraclius-routs-the-persians-at-nineveh/index.md",
+      "words": 978
+    },
     {
       "slug": "451-council-of-chalcedon-splits-the-eastern-churches",
       "desk": "ΛRX Intercept",
