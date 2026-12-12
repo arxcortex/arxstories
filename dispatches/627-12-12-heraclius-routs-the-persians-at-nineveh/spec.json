@@ -1,0 +1,18 @@
+{
+ "layout": "card",
+ "art": "art.jpg",
+ "desk": "ΛRX INTERCEPT",
+ "meta": "627 · Nineveh",
+ "title": "Heraclius Routs the Persians at Nineveh and Khosrow II Falls",
+ "title_size": 54,
+ "dek": "On 12 December 627 Heraclius breaks a Persian army near Nineveh and its general dies. Ten weeks later Khosrow II's nobles depose him, and the last Roman–Persian war ends.",
+ "body": "About 6,000 Persians fell with Rhahzadh. Heraclius sacked Dastagird and won back the True Cross in the peace. Nine years later Arab armies routed both empires.",
+ "panels": [
+  {"icon": "crown", "label": "Heraclius Said", "text": "Heraclius said, in a dispatch read in Hagia Sophia on 15 May 628, that God had cast down the arrogant Chosroes, opponent of God, for blaspheming Christ and the Virgin."},
+  {"icon": "tower", "label": "Khosrow Said", "text": "Khosrow said, in al-Tabari's account of his answer to his son, that after God a king of kings rests on money and soldiers, and that his hoard guarded a realm ringed by enemies."},
+  {"icon": "scales", "label": "The Stakes", "text": "Both kings claimed God's favour and both squeezed their subjects to pay for armies; at stake was who would tax Syria, Egypt and Mesopotamia: Constantinople or Ctesiphon."}
+ ],
+ "focus": [1000, 470],
+ "grade": "none",
+ "caption": "Piero della Francesca, c. 1452–66 · public domain"
+}
