@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 44,
+  "count": 45,
   "entries": [
     {
       "slug": "627-12-12-heraclius-routs-the-persians-at-nineveh",
@@ -3660,6 +3660,141 @@
       ],
       "path": "dispatches/1576-bodin-defines-sovereignty/index.md",
       "words": 1638
+    },
+    {
+      "slug": "1545-12-13-council-of-trent-opens",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "The Council of Trent Opens, and the Split It Was Meant to Heal Hardens",
+      "dek": "On 13 December 1545 about thirty bishops open the council Christendom had demanded for a generation. Pope and emperor want different things from it, and the Lutherans stay away.",
+      "date": "1545-12-13",
+      "year": 1545,
+      "location": "Trent",
+      "coords": [
+        46.0667,
+        11.1167
+      ],
+      "severity": 3,
+      "card": "dispatches/1545-12-13-council-of-trent-opens/card.png",
+      "art": "dispatches/1545-12-13-council-of-trent-opens/art.jpg",
+      "pair": {
+        "left_label": "The Council Said",
+        "left": "The council's fathers said, in the decree that opened it on 13 December 1545, that it met for the extirpation of heresies, the peace and union of the Church and the reformation of clergy and people.",
+        "right_label": "Luther Said",
+        "right": "Luther said, in the preface to his Smalcald Articles, written for the council Paul III had called in 1537, that the Roman court was dreadfully afraid of a truly free Christian council."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Both sides called for a council and both claimed to speak for the whole Church; at stake was who would judge doctrine in Germany and run its churches: the pope's legates or the Protestant princes."
+      },
+      "tags": [
+        "trent",
+        "council-of-trent",
+        "paul-iii",
+        "charles-v",
+        "martin-luther",
+        "giovanni-del-monte",
+        "reginald-pole",
+        "marcello-cervini",
+        "schmalkaldic-league",
+        "schmalkaldic-war",
+        "counter-reformation",
+        "protestant-reformation",
+        "holy-roman-empire",
+        "papacy",
+        "peace-of-augsburg",
+        "16th-century"
+      ],
+      "sources": [
+        {
+          "title": "Council of Trent",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Council_of_Trent",
+          "role": "origin"
+        },
+        {
+          "title": "Council of Trent",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Council_of_Trent",
+          "role": "origin"
+        },
+        {
+          "title": "Johann Peter Kirsch, Council of Trent, Catholic Encyclopedia vol. 15 (1912)",
+          "outlet": "New Advent",
+          "url": "https://www.newadvent.org/cathen/15030c.htm",
+          "role": "origin"
+        },
+        {
+          "title": "The Council of Trent, Session the First (13 December 1545), trans. J. Waterworth (1848)",
+          "outlet": "Hanover Historical Texts Project",
+          "url": "https://history.hanover.edu/texts/trent/ct01.html",
+          "role": "origin"
+        },
+        {
+          "title": "Martin Luther, The Smalcald Articles (1537), preface",
+          "outlet": "Book of Concord",
+          "url": "https://bookofconcord.org/smalcald-articles/",
+          "role": "origin"
+        },
+        {
+          "title": "Pope Paul III",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pope_Paul_III",
+          "role": "context"
+        },
+        {
+          "title": "Pope Paul III",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Pope_Paul_III",
+          "role": "context"
+        },
+        {
+          "title": "Schmalkaldic War",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Schmalkaldic_War",
+          "role": "context"
+        },
+        {
+          "title": "Smalcald Articles",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Smalcald_Articles",
+          "role": "context"
+        },
+        {
+          "title": "Augsburg Interim",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Augsburg_Interim",
+          "role": "context"
+        },
+        {
+          "title": "Peace of Augsburg",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Peace_of_Augsburg",
+          "role": "context"
+        },
+        {
+          "title": "Martin Luther",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Martin_Luther",
+          "role": "context"
+        },
+        {
+          "title": "Session of the Council of Trent, anonymous painting formerly attributed to Titian (second half of the 16th century)",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Tridentinum.jpg",
+          "role": "side"
+        },
+        {
+          "title": "Titian, Portrait of Pope Paul III (1543), Museo di Capodimonte, Naples",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Paul_III_Farnese_(by_Titian)_-_National_Museum_of_Capodimonte.jpg",
+          "role": "side"
+        }
+      ],
+      "path": "dispatches/1545-12-13-council-of-trent-opens/index.md",
+      "words": 1168
     },
     {
       "slug": "1454-01-06-mehmed-ii-makes-gennadios-patriarch",
