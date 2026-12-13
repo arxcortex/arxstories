@@ -1,0 +1,18 @@
+{
+ "layout": "card",
+ "art": "art.jpg",
+ "desk": "ΛRX INTERCEPT",
+ "meta": "1545 · Trent",
+ "title": "The Council of Trent Opens, and the Split It Was Meant to Heal Hardens",
+ "title_size": 52,
+ "dek": "On 13 December 1545 about thirty bishops open the council Christendom had demanded for a generation. Pope and emperor want different things from it, and the Lutherans stay away.",
+ "body": "Charles V wanted reform first; the legates insisted on doctrine. Within seven months the emperor was at war with the Lutheran princes. The council sat, on and off, until 1563.",
+ "panels": [
+  {"icon": "crossed-keys", "label": "The Council Said", "text": "The council's fathers said, in the decree that opened it on 13 December 1545, that it met for the extirpation of heresies, the peace and union of the Church and the reformation of clergy and people."},
+  {"icon": "book", "label": "Luther Said", "text": "Luther said, in the preface to his Smalcald Articles, written for the council Paul III had called in 1537, that the Roman court was dreadfully afraid of a truly free Christian council."},
+  {"icon": "scales", "label": "The Stakes", "text": "Both sides called for a council and both claimed to speak for the whole Church; at stake was who would judge doctrine in Germany and run its churches: the pope's legates or the Protestant princes."}
+ ],
+ "focus": [820, 520],
+ "grade": "none",
+ "caption": "Session of the Council of Trent, 16th c. · public domain"
+}
