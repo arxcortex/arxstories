@@ -1,0 +1,18 @@
+{
+ "layout": "card",
+ "art": "art.jpg",
+ "desk": "ΛRX INTERCEPT",
+ "meta": "1995 · Paris",
+ "title": "Balkan Presidents Sign the Dayton Peace in Paris, Dividing Bosnia in Two",
+ "title_size": 54,
+ "dek": "On 14 December 1995 the presidents of Serbia, Croatia and Bosnia sign the treaty that ends the Bosnian War. Bosnia survives as one state, split 51 to 49 between two entities.",
+ "body": "The talks followed NATO bombing and a Croat–Bosniak offensive. The treaty's annexes wrote Bosnia's constitution, with ethnic quotas and a foreign High Representative to enforce it.",
+ "panels": [
+  {"icon": "dove", "label": "Bosnia's President Said", "text": "Bosnia's president said, at the Paris signing, that his government took part without enthusiasm, as if taking bitter medicine; at Dayton he had called it perhaps not a just peace, but more just than war."},
+  {"icon": "tower", "label": "Serbia's President Said", "text": "Serbia's president said, at the Paris signing, that his country had been an outcast too long and that even-handedness was the key to the peace force's success, just as partiality was the key to failure."},
+  {"icon": "scales", "label": "The Stakes", "text": "Both presidents signed under great-power pressure and both judged the peace by how outsiders would enforce it; at stake was who would rule Bosnia's land, police and revenues: Sarajevo or the Serb Republic."}
+ ],
+ "focus": [1000, 560],
+ "grade": "none",
+ "caption": "Élysée Palace, 14 Dec 1995 · NATO photo · public domain"
+}
