@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 46,
+  "count": 47,
   "entries": [
     {
       "slug": "627-12-12-heraclius-routs-the-persians-at-nineveh",
@@ -3334,6 +3334,159 @@
       ],
       "path": "dispatches/1907-08-31-britain-and-russia-split-persia-and-end-the-great-game/index.md",
       "words": 791
+    },
+    {
+      "slug": "1791-12-15-virginia-ratifies-the-bill-of-rights",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Virginia Ratifies the Bill of Rights, Two Years After Its Senate Stalled It",
+      "dek": "On 15 December 1791 Virginia becomes the eleventh of fourteen states to ratify, and ten of the twelve amendments Congress sent out in 1789 enter the Constitution as the Bill of Rights.",
+      "date": "1791-12-15",
+      "year": 1791,
+      "location": "Richmond",
+      "coords": [
+        37.5385,
+        -77.4336
+      ],
+      "severity": 4,
+      "card": "dispatches/1791-12-15-virginia-ratifies-the-bill-of-rights/card.png",
+      "art": "dispatches/1791-12-15-virginia-ratifies-the-bill-of-rights/art.jpg",
+      "pair": {
+        "left_label": "Madison Said",
+        "left": "Madison said, introducing the amendments in June 1789, that most of the Constitution's opponents wanted guards for particular rights, and that courts would make such rights an impenetrable bulwark against power.",
+        "right_label": "Virginia's Senate Majority Said",
+        "right": "Virginia's Senate majority said, in December 1789, that Virginians would never have ratified the Constitution without hope of far greater amendment, and that the third article was totally inadequate."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Both sides claimed to guard liberty; at stake was whether amendments would only list rights against Congress or also cut its power to tax directly, as Virginia's convention had asked."
+      },
+      "memeplex": {
+        "ideas": [
+          "federalists",
+          "anti_federalists"
+        ]
+      },
+      "tags": [
+        "bill-of-rights",
+        "us-constitution",
+        "ratification",
+        "virginia",
+        "james-madison",
+        "richard-henry-lee",
+        "george-mason",
+        "patrick-henry",
+        "alexander-hamilton",
+        "thomas-jefferson",
+        "federalists",
+        "anti-federalists",
+        "first-congress",
+        "federalism",
+        "united-states",
+        "18th-century"
+      ],
+      "sources": [
+        {
+          "title": "United States Bill of Rights",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/United_States_Bill_of_Rights",
+          "role": "origin"
+        },
+        {
+          "title": "United States Bill of Rights",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/United_States_Bill_of_Rights",
+          "role": "origin"
+        },
+        {
+          "title": "The Bill of Rights: How Did it Happen?",
+          "outlet": "National Archives",
+          "url": "https://www.archives.gov/founding-docs/bill-of-rights/how-did-it-happen",
+          "role": "origin"
+        },
+        {
+          "title": "The Bill of Rights to the U.S. Constitution, December 15, 1791",
+          "outlet": "Library of Virginia",
+          "url": "https://www.lva.virginia.gov/collections/educator-resources/dbva/items/show/181",
+          "role": "origin"
+        },
+        {
+          "title": "Amendments to the Constitution, 8 June 1789 (Madison in the House)",
+          "outlet": "Founders Online, National Archives",
+          "url": "https://founders.archives.gov/documents/Madison/01-12-02-0126",
+          "role": "origin"
+        },
+        {
+          "title": "Richard Henry Lee and William Grayson to the Speaker of the Virginia House of Delegates (28 September 1789)",
+          "outlet": "ConSource",
+          "url": "https://www.consource.org/document/richard-henry-lee-and-william-grayson-to-the-speaker-of-the-virginia-house-of-delegates-1789-9-28/",
+          "role": "origin"
+        },
+        {
+          "title": "James Madison to George Washington, 5 December 1789",
+          "outlet": "Founders Online, National Archives",
+          "url": "https://founders.archives.gov/documents/Madison/01-12-02-0303",
+          "role": "origin"
+        },
+        {
+          "title": "J. Gordon Hylton, Virginia and the Ratification of the Bill of Rights, 1789–1791, 25 U. Rich. L. Rev. 433 (1991)",
+          "outlet": "University of Richmond Law Review",
+          "url": "https://scholarship.richmond.edu/lawreview/vol25/iss3/3/",
+          "role": "origin"
+        },
+        {
+          "title": "Federalist No. 84",
+          "outlet": "Avalon Project, Yale Law School",
+          "url": "https://avalon.law.yale.edu/18th_century/fed84.asp",
+          "role": "context"
+        },
+        {
+          "title": "Thomas Jefferson to James Madison, 20 December 1787",
+          "outlet": "Founders Online, National Archives",
+          "url": "https://founders.archives.gov/documents/Jefferson/01-12-02-0454",
+          "role": "context"
+        },
+        {
+          "title": "Vermont Republic",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vermont_Republic",
+          "role": "context"
+        },
+        {
+          "title": "Twenty-seventh Amendment to the United States Constitution",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Twenty-seventh_Amendment_to_the_United_States_Constitution",
+          "role": "context"
+        },
+        {
+          "title": "Barron v. Baltimore",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Barron_v._Baltimore",
+          "role": "context"
+        },
+        {
+          "title": "Incorporation of the Bill of Rights",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Incorporation_of_the_Bill_of_Rights",
+          "role": "context"
+        },
+        {
+          "title": "The Bill of Rights, twelve articles of amendment passed by Congress (25 September 1789), National Archives",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_(page_1).jpg",
+          "role": "side"
+        },
+        {
+          "title": "James Madison, portrait by John Vanderlyn (1816), White House collection",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:James_Madison.jpg",
+          "role": "side"
+        }
+      ],
+      "path": "dispatches/1791-12-15-virginia-ratifies-the-bill-of-rights/index.md",
+      "words": 1444
     },
     {
       "slug": "1787-09-17-thirty-nine-delegates-sign-the-us-constitution",

@@ -1,0 +1,33 @@
+{
+ "layout": "card",
+ "art": "art.jpg",
+ "desk": "ΛRX INTERCEPT",
+ "meta": "1791 · Richmond",
+ "title": "Virginia Ratifies the Bill of Rights, Two Years After Its Senate Stalled It",
+ "title_size": 56,
+ "dek": "On 15 December 1791 Virginia becomes the eleventh of fourteen states to ratify, and ten of the twelve amendments Congress sent out in 1789 enter the Constitution as the Bill of Rights.",
+ "body": "The amendments bound only the federal government: the Senate had struck Madison's clause binding the states. Of the twelve articles, one never passed and one waited until 1992.",
+ "panels": [
+  {
+   "icon": "scroll",
+   "label": "Madison Said",
+   "text": "Madison said, introducing the amendments in June 1789, that most opponents wanted guards for particular rights, and that courts would make them an impenetrable bulwark against power."
+  },
+  {
+   "icon": "tower",
+   "label": "Virginia's Senate Said",
+   "text": "Virginia's Senate majority said, in December 1789, that Virginians ratified only in hope of far greater amendment, and that the third article was totally inadequate."
+  },
+  {
+   "icon": "scales",
+   "label": "The Stakes",
+   "text": "Both sides claimed to guard liberty; at stake was whether amendments would only list rights against Congress or also cut its power to tax directly, as Virginia's convention had asked."
+  }
+ ],
+ "focus": [
+  1000,
+  380
+ ],
+ "grade": "none",
+ "caption": "Articles of amendment, 25 Sep 1789 · National Archives · public domain"
+}
