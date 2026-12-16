@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 48,
+  "count": 49,
   "entries": [
     {
       "slug": "627-12-12-heraclius-routs-the-persians-at-nineveh",
@@ -4249,6 +4249,94 @@
       ],
       "path": "dispatches/1545-12-13-council-of-trent-opens/index.md",
       "words": 1168
+    },
+    {
+      "slug": "1492-03-31-alhambra-decree-expels-spains-jews",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Ferdinand and Isabella Order Spain's Jews to Convert or Leave by the Alhambra Decree",
+      "dek": "On 31 March 1492 the Catholic Monarchs ordered unconverted Jews to leave Castile and Aragon by the end of July, ending more than a millennium of Jewish life in Spain.",
+      "date": "1492-03-31",
+      "year": 1492,
+      "location": "Granada",
+      "coords": [
+        37.1761,
+        -3.5881
+      ],
+      "severity": 3,
+      "card": "dispatches/1492-03-31-alhambra-decree-expels-spains-jews/card.png",
+      "art": "dispatches/1492-03-31-alhambra-decree-expels-spains-jews/art.jpg",
+      "pair": {
+        "left_label": "The Crown Argued",
+        "left": "Ferdinand and Isabella argued that Jews drew conversos back to Jewish practice, and that only expelling them could protect the Catholic faith of the newly united kingdoms.",
+        "right_label": "The Exiles Answered",
+        "right": "Jewish chroniclers and the exiles answered that the decree punished a whole people for its faith, and that many had served the crown as physicians, financiers and officials through the Granada war."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "The crown cast the expulsion as a defense of faith; the exiles bore it as a sentence on their religion. At stake was whether a Christian kingdom would tolerate Jews at all, and where Sephardic life would continue."
+      },
+      "tags": [
+        "alhambra-decree",
+        "spain",
+        "granada",
+        "ferdinand",
+        "isabella",
+        "sephardim",
+        "expulsion",
+        "conversos",
+        "spanish-inquisition",
+        "ottoman-empire",
+        "15th-century"
+      ],
+      "sources": [
+        {
+          "title": "Alhambra Decree",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alhambra_Decree",
+          "role": "origin"
+        },
+        {
+          "title": "Alhambra Decree",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Alhambra_Decree",
+          "role": "origin"
+        },
+        {
+          "title": "The Alhambra Decree (or the Edict of Expulsion), March 31, 1492 (translation)",
+          "outlet": "Weitzman National Museum of American Jewish History",
+          "url": "https://theweitzman.org/wp-content/uploads/2026/06/The-Alhambra-Decree-or-the-Edict-of-Expulsion-March-31-1492.pdf",
+          "role": "origin"
+        },
+        {
+          "title": "Expulsion of Jews from Spain",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Expulsion_of_Jews_from_Spain",
+          "role": "context"
+        },
+        {
+          "title": "History of the Jews in Spain",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/History_of_the_Jews_in_Spain",
+          "role": "context"
+        },
+        {
+          "title": "Sephardic Jews",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sephardic_Jews",
+          "role": "side"
+        },
+        {
+          "title": "Edicto de Granada",
+          "outlet": "Spanish Wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Edicto_de_Granada",
+          "role": "side"
+        }
+      ],
+      "path": "dispatches/1492-03-31-alhambra-decree-expels-spains-jews/index.md",
+      "words": 676
     },
     {
       "slug": "1454-01-06-mehmed-ii-makes-gennadios-patriarch",
