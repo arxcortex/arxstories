@@ -1,0 +1,18 @@
+{
+ "layout": "card",
+ "art": "art.jpg",
+ "desk": "ΛRX INTERCEPT",
+ "meta": "10 Sept 2026 · Bab el-Mandeb",
+ "title": "Houthis Seize Mokha and Perim Island, Tightening Their Grip on the Bab el-Mandeb",
+ "title_size": 50,
+ "dek": "On 10 September 2026 Houthi forces took the Red Sea port of Mokha, and the next day Yemen's government said its troops had withdrawn from Perim Island.",
+ "body": "Perim lies in the Bab el-Mandeb and splits it into two channels, a vantage over ships entering or leaving the Red Sea.",
+ "panels": [
+  {"icon": "flame", "label": "The Houthis Say", "text": "The Houthis say their offensive expelled Saudi-backed forces from Yemen's west coast, and that navigation stays safe for all companies except Saudi vessels."},
+  {"icon": "eye", "label": "The Government Says", "text": "The Saudi-backed Yemeni government says the Houthi offensive was planned and supported by Iran, and its leaders say its forces are regrouping to return to the battle."},
+  {"icon": "scales", "label": "The Stakes", "text": "Each side casts the other as the aggressor; at stake is who holds the shores of the Bab el-Mandeb, Saudi oil's main way out while Hormuz stays shut."}
+ ],
+ "focus": [593, 640],
+ "grade": "none",
+ "caption": "NASA satellite image · Perim Island and the Sheikh Said Peninsula, public domain"
+}
