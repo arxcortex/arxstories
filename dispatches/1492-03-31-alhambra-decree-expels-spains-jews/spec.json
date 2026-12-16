@@ -1,0 +1,18 @@
+{
+ "layout": "card",
+ "art": "art.jpg",
+ "desk": "ΛRX INTERCEPT",
+ "meta": "31 March 1492 · Granada",
+ "title": "Ferdinand and Isabella Order Spain's Jews to Convert or Leave by the Alhambra Decree",
+ "title_size": 48,
+ "dek": "On 31 March 1492 the Catholic Monarchs ordered unconverted Jews to leave Castile and Aragon by the end of July.",
+ "body": "The exiles went mainly to Portugal, North Africa, Italy and the Ottoman Empire, where Sultan Bayezid II gave many refuge.",
+ "panels": [
+  {"icon": "crown", "label": "The Crown Argued", "text": "Ferdinand and Isabella argued that Jews drew conversos back to Jewish practice, and that only expelling them could protect the Catholic faith of the newly united kingdoms."},
+  {"icon": "scroll", "label": "The Exiles Answered", "text": "Jewish chroniclers and the exiles answered that the decree punished a whole people for its faith, and that many had served the crown as physicians, financiers and officials through the Granada war."},
+  {"icon": "scales", "label": "The Stakes", "text": "The crown cast the expulsion as a defense of faith; the exiles bore it as a sentence on their religion. At stake was whether a Christian kingdom would tolerate Jews at all, and where Sephardic life would continue."}
+ ],
+ "focus": [1000, 900],
+ "grade": "none",
+ "caption": "Emilio Sala, 1889 · oil painting, public domain"
+}
