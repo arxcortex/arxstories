@@ -1803,6 +1803,99 @@
       "words": 562
     },
     {
+      "slug": "2026-09-10-houthis-seize-mokha-and-perim-bab-el-mandeb",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Conflict",
+      "story_type": "contested",
+      "title": "Houthis Seize Mokha and Perim Island, Tightening Their Grip on the Bab el-Mandeb",
+      "dek": "On 10 September 2026 Houthi forces took the Red Sea port of Mokha, and the next day Yemen's government said its troops had withdrawn from Perim Island in the strait.",
+      "date": "2026-09-10",
+      "year": 2026,
+      "location": "Mokha and Perim Island, Yemen",
+      "coords": [
+        12.65,
+        43.42
+      ],
+      "severity": 5,
+      "card": "dispatches/2026-09-10-houthis-seize-mokha-and-perim-bab-el-mandeb/card.png",
+      "art": "dispatches/2026-09-10-houthis-seize-mokha-and-perim-bab-el-mandeb/art.jpg",
+      "pair": {
+        "left_label": "The Houthis Say",
+        "left": "The Houthis say their offensive expelled Saudi-backed forces from Yemen's west coast, and that navigation stays safe for all companies except Saudi vessels.",
+        "right_label": "The Government Says",
+        "right": "The Saudi-backed Yemeni government says the Houthi offensive was planned and supported by Iran, and its leaders say its forces are regrouping to return to the battle."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Each side casts the other as the aggressor; at stake is who holds the shores of the Bab el-Mandeb, Saudi oil's main way out while Hormuz stays shut."
+      },
+      "tags": [
+        "houthis",
+        "yemen",
+        "mokha",
+        "perim",
+        "bab-el-mandeb",
+        "red-sea",
+        "saudi-arabia",
+        "iran-war",
+        "shipping",
+        "chokepoint"
+      ],
+      "sources": [
+        {
+          "title": "Yemen's Houthis seize strategic Red Sea port of Mokha",
+          "outlet": "BBC",
+          "url": "https://www.bbc.com/news/articles/c4g7vr0lngwo",
+          "role": "origin"
+        },
+        {
+          "title": "Houthis seize Yemen's entire western coast and vital Red Sea islands",
+          "outlet": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/09/11/houthis-seize-yemens-entire-western-coast-and-strategic-red-sea-islands/",
+          "role": "origin"
+        },
+        {
+          "title": "Houthis claim major advance in Yemen and tighten grip on Red Sea shipping lane",
+          "outlet": "BBC",
+          "url": "https://www.bbc.com/news/articles/c23x72yx2rvo",
+          "role": "origin"
+        },
+        {
+          "title": "2026 Yemen offensives",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives",
+          "role": "context"
+        },
+        {
+          "title": "Houthis capture more Yemeni Red Sea islands, tightening grip on Bab el-Mandeb",
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/09/14/houthis-capture-more-yemeni-red-sea-islands-tightening-grip-on-bab-el-mandeb",
+          "role": "context"
+        },
+        {
+          "title": "Bab-el-Mandeb",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bab-el-Mandeb",
+          "role": "context"
+        },
+        {
+          "title": "Houthis",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Houthis",
+          "role": "side"
+        },
+        {
+          "title": "2026 Iran war",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+          "role": "side"
+        }
+      ],
+      "path": "dispatches/2026-09-10-houthis-seize-mokha-and-perim-bab-el-mandeb/index.md",
+      "words": 669
+    },
+    {
       "slug": "2026-01-03-us-forces-seize-maduro-in-caracas",
       "desk": "ΛRX Intercept",
       "author": "Arx",
