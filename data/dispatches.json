@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 47,
+  "count": 48,
   "entries": [
     {
       "slug": "627-12-12-heraclius-routs-the-persians-at-nineveh",
@@ -3599,6 +3599,130 @@
       ],
       "path": "dispatches/1787-09-17-thirty-nine-delegates-sign-the-us-constitution/index.md",
       "words": 735
+    },
+    {
+      "slug": "1773-12-16-bostonians-throw-east-india-company-tea",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Bostonians Throw the East India Company's Tea into the Harbor as Hutchinson Holds Firm",
+      "dek": "On 16 December 1773 men from a mass meeting at the Old South Meeting House board three ships and empty 340 chests of East India Company tea into the harbor. Parliament answers by closing the port.",
+      "date": "1773-12-16",
+      "year": 1773,
+      "location": "Boston",
+      "coords": [
+        42.3536,
+        -71.0524
+      ],
+      "severity": 4,
+      "card": "dispatches/1773-12-16-bostonians-throw-east-india-company-tea/card.png",
+      "art": "dispatches/1773-12-16-bostonians-throw-east-india-company-tea/art.jpg",
+      "pair": {
+        "left_label": "John Adams Said",
+        "left": "John Adams wrote in his diary on 17 December 1773 that the tea could not be sent back, and that there was no alternative but to destroy it or let it be landed.",
+        "right_label": "Governor Hutchinson Said",
+        "right": "Governor Hutchinson wrote on 2 January 1774 that he could not have prevented the destruction without conceding to the unreasonable demands of a lawless set of men."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Both sides cast the other as lawless; at stake was whether Parliament's right to tax and license trade in the colonies would stand, or give way to the town meetings that claimed it for themselves."
+      },
+      "memeplex": {
+        "ideas": [
+          "american_republicanism"
+        ]
+      },
+      "tags": [
+        "boston-tea-party",
+        "tea-act",
+        "east-india-company",
+        "thomas-hutchinson",
+        "john-adams",
+        "samuel-adams",
+        "lord-north",
+        "sons-of-liberty",
+        "townshend-acts",
+        "coercive-acts",
+        "boston-port-act",
+        "american-revolution",
+        "taxation",
+        "monopoly",
+        "trade",
+        "massachusetts",
+        "great-britain",
+        "18th-century"
+      ],
+      "sources": [
+        {
+          "title": "Boston Tea Party",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Boston_Tea_Party",
+          "role": "origin"
+        },
+        {
+          "title": "Coming of the American Revolution: Boston Tea Party",
+          "outlet": "Massachusetts Historical Society",
+          "url": "https://www.masshist.org/revolution/teaparty.php",
+          "role": "origin"
+        },
+        {
+          "title": "Diary of John Adams, 17 December 1773",
+          "outlet": "Founders Online, National Archives",
+          "url": "https://founders.archives.gov/documents/Adams/01-02-02-0003-0008-0001",
+          "role": "origin"
+        },
+        {
+          "title": "The Papers of Thomas Hutchinson, letters of December 1773 to January 1774 (to Lord Dartmouth, Israel Mauduit, Edward Montagu and James Gambier)",
+          "outlet": "Colonial Society of Massachusetts",
+          "url": "https://www.colonialsociety.org/publications/4959/response-council",
+          "role": "origin"
+        },
+        {
+          "title": "Tea Act 1773 (13 George III, c. 44)",
+          "outlet": "The Statutes Project",
+          "url": "https://statutes.org.uk/site/the-statutes/eighteenth-century/1773-13-george-3-c-44-the-tea-act/",
+          "role": "origin"
+        },
+        {
+          "title": "Boston Tea Party",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Boston_Tea_Party",
+          "role": "context"
+        },
+        {
+          "title": "Tea Act",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tea_Act",
+          "role": "context"
+        },
+        {
+          "title": "Thomas Hutchinson (governor)",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thomas_Hutchinson_(governor)",
+          "role": "context"
+        },
+        {
+          "title": "Intolerable Acts",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Intolerable_Acts",
+          "role": "context"
+        },
+        {
+          "title": "Boston Tea Party (engraving by W. D. Cooper, The History of North America, London, 1789), Library of Congress",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Boston_Tea_Party-Cooper.jpg",
+          "role": "side"
+        },
+        {
+          "title": "Thomas Hutchinson, portrait by Edward Truman, 1741, Massachusetts Historical Society",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:ThomasHutchinsonByEdwardTruman.jpg",
+          "role": "side"
+        }
+      ],
+      "path": "dispatches/1773-12-16-bostonians-throw-east-india-company-tea/index.md",
+      "words": 1236
     },
     {
       "slug": "1651-hobbes-publishes-leviathan",

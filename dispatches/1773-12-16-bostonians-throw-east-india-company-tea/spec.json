@@ -1,0 +1,33 @@
+{
+ "layout": "card",
+ "art": "art.jpg",
+ "desk": "ΛRX INTERCEPT",
+ "meta": "1773 · Boston",
+ "title": "Bostonians Throw the East India Company's Tea into the Harbor as Hutchinson Holds Firm",
+ "title_size": 56,
+ "dek": "On 16 December 1773 men from a mass meeting at the Old South Meeting House board three ships and empty 340 chests of East India Company tea into the harbor. Parliament answers by closing the port.",
+ "body": "The Tea Act cut the Company's costs but kept the three-pence Townshend duty on tea. Boston's consignees included two sons of Governor Hutchinson, who refused to let the ships sail without paying the duty.",
+ "panels": [
+  {
+   "icon": "scroll",
+   "label": "John Adams Said",
+   "text": "John Adams wrote in his diary on 17 December 1773 that the tea could not be sent back, and that there was no alternative but to destroy it or let it be landed."
+  },
+  {
+   "icon": "crown",
+   "label": "Governor Hutchinson Said",
+   "text": "Governor Hutchinson wrote on 2 January 1774 that he could not have prevented the destruction without conceding to the unreasonable demands of a lawless set of men."
+  },
+  {
+   "icon": "scales",
+   "label": "The Stakes",
+   "text": "Both sides cast the other as lawless; at stake was whether Parliament's right to tax and license trade in the colonies would stand, or give way to the town meetings that claimed it for themselves."
+  }
+ ],
+ "focus": [
+  1000,
+  520
+ ],
+ "grade": "none",
+ "caption": "Boston, 16 Dec 1773 · Cooper engraving, 1789 · public domain"
+}
