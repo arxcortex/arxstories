@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 51,
+  "count": 52,
   "entries": [
     {
       "slug": "627-12-12-heraclius-routs-the-persians-at-nineveh",
@@ -242,6 +242,105 @@
       ],
       "path": "dispatches/451-council-of-chalcedon-splits-the-eastern-churches/index.md",
       "words": 781
+    },
+    {
+      "slug": "330-05-11-constantine-dedicates-constantinople",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Constantine Dedicates Constantinople as the Roman Empire's New Eastern Capital",
+      "dek": "On 11 May 330 Constantine consecrated rebuilt Byzantium as a New Rome on the Bosporus. It remained a Roman capital until the Ottoman conquest of 1453.",
+      "date": "330-05-11",
+      "year": 330,
+      "location": "Constantinople",
+      "coords": [
+        41.0086,
+        28.9714
+      ],
+      "severity": 3,
+      "card": "dispatches/330-05-11-constantine-dedicates-constantinople/card.png",
+      "art": "dispatches/330-05-11-constantine-dedicates-constantinople/art.jpg",
+      "pair": {
+        "left_label": "Eusebius Wrote",
+        "left": "Eusebius of Caesarea wrote that Constantine consecrated the city to the martyrs' God and purged it of idolatry, so that no altar there would be stained with sacrificial blood.",
+        "right_label": "Zosimus Wrote",
+        "right": "Zosimus wrote, around 500, that Constantine left Rome after scorning its rites and spent the public treasure on unnecessary buildings, among them temples to Rhea and the Fortune of Rome."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Eusebius cast the founding as the birth of a Christian capital; Zosimus cast it as the extravagance of an emperor who had turned on Rome's gods. At stake was where the empire's power, revenue and faith would center, and whether old Rome would keep its primacy."
+      },
+      "tags": [
+        "constantinople",
+        "constantine",
+        "byzantium",
+        "nova-roma",
+        "roman-empire",
+        "bosporus",
+        "eusebius",
+        "zosimus",
+        "late-antiquity",
+        "4th-century"
+      ],
+      "sources": [
+        {
+          "title": "Constantinople",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Constantinople",
+          "role": "origin"
+        },
+        {
+          "title": "Constantinople",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Constantinople",
+          "role": "origin"
+        },
+        {
+          "title": "Eusebius, Life of Constantine, Book III, ch. 48 (translation)",
+          "outlet": "New Advent",
+          "url": "https://www.newadvent.org/fathers/25023.htm",
+          "role": "origin"
+        },
+        {
+          "title": "Zosimus, New History, Book 2 (1814 translation)",
+          "outlet": "Tertullian Project",
+          "url": "https://www.tertullian.org/fathers/zosimus02_book2.htm",
+          "role": "origin"
+        },
+        {
+          "title": "Battle of Chrysopolis",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Chrysopolis",
+          "role": "context"
+        },
+        {
+          "title": "Column of Constantine",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Column_of_Constantine",
+          "role": "context"
+        },
+        {
+          "title": "First Council of Constantinople",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Council_of_Constantinople",
+          "role": "context"
+        },
+        {
+          "title": "Life of Constantine",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Life_of_Constantine",
+          "role": "side"
+        },
+        {
+          "title": "Zosimus (historian)",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zosimus_(historian)",
+          "role": "side"
+        }
+      ],
+      "path": "dispatches/330-05-11-constantine-dedicates-constantinople/index.md",
+      "words": 626
     },
     {
       "slug": "213bc-qins-first-emperor-orders-the-books-burned",
