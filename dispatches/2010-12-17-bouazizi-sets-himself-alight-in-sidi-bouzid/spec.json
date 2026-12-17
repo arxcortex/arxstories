@@ -1,0 +1,33 @@
+{
+ "layout": "card",
+ "art": "art.jpg",
+ "desk": "ΛRX INTERCEPT",
+ "meta": "2010 · Sidi Bouzid",
+ "title": "Mohamed Bouazizi Sets Himself Alight in Sidi Bouzid, and Ben Ali Falls Within a Month",
+ "title_size": 56,
+ "dek": "On 17 December 2010 a 26-year-old fruit seller sets himself alight outside the governor's office in Sidi Bouzid. Protests spread to Tunis, and on 14 January Ben Ali flees to Saudi Arabia.",
+ "body": "Municipal officials had seized his goods, saying he needed a permit, and the governor's office refused to see him. His family said an inspector slapped him; she denied it and was later cleared.",
+ "panels": [
+  {
+   "icon": "crown",
+   "label": "Ben Ali Said",
+   "text": "Ben Ali said on 28 December 2010 that the use of violence in the streets by a minority of extremists against the interests of their country was not acceptable."
+  },
+  {
+   "icon": "flame",
+   "label": "The Union Said",
+   "text": "Sami Tahr of the high-school teachers' union said on 27 December that protesters had gathered to salute the martyrs of repression who sought only their right to work."
+  },
+  {
+   "icon": "scales",
+   "label": "The Stakes",
+   "text": "Both sides claimed to speak for Tunisia's jobs; at stake was whether a ruling circle 23 years in power could hold the street, or whether the street could remove it."
+  }
+ ],
+ "focus": [
+  1080,
+  840
+ ],
+ "grade": "warm",
+ "caption": "Tunis, 14 Jan 2011 · Skotch 79 · CC0 public domain"
+}
