@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 50,
+  "count": 51,
   "entries": [
     {
       "slug": "627-12-12-heraclius-routs-the-persians-at-nineveh",
@@ -3148,6 +3148,136 @@
       ],
       "path": "dispatches/2020-03-23-fed-cuts-to-zero-pledges-open-ended-buying/index.md",
       "words": 588
+    },
+    {
+      "slug": "2010-12-17-bouazizi-sets-himself-alight-in-sidi-bouzid",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Mohamed Bouazizi Sets Himself Alight in Sidi Bouzid, and Ben Ali Falls Within a Month",
+      "dek": "On 17 December 2010 a 26-year-old fruit seller sets himself alight outside the governor's office in Sidi Bouzid. Protests spread to Tunis, and on 14 January Ben Ali flees to Saudi Arabia.",
+      "date": "2010-12-17",
+      "year": 2010,
+      "location": "Sidi Bouzid",
+      "coords": [
+        35.0381,
+        9.4858
+      ],
+      "severity": 5,
+      "card": "dispatches/2010-12-17-bouazizi-sets-himself-alight-in-sidi-bouzid/card.png",
+      "art": "dispatches/2010-12-17-bouazizi-sets-himself-alight-in-sidi-bouzid/art.jpg",
+      "pair": {
+        "left_label": "Ben Ali Said",
+        "left": "Ben Ali said on 28 December 2010 that the use of violence in the streets by a minority of extremists against the interests of their country was not acceptable.",
+        "right_label": "The Union Said",
+        "right": "Sami Tahr of the high-school teachers' union said on 27 December that protesters had gathered to salute the martyrs of repression who sought only their right to work."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Both sides claimed to speak for Tunisia's jobs; at stake was whether a ruling circle 23 years in power could hold the street, or whether the street could remove it."
+      },
+      "tags": [
+        "mohamed-bouazizi",
+        "sidi-bouzid",
+        "tunisia",
+        "tunisian-revolution",
+        "arab-spring",
+        "zine-el-abidine-ben-ali",
+        "fedia-hamdi",
+        "self-immolation",
+        "street-vendors",
+        "corruption",
+        "unemployment",
+        "protest",
+        "police",
+        "hosni-mubarak",
+        "egypt",
+        "north-africa",
+        "21st-century"
+      ],
+      "sources": [
+        {
+          "title": "Mohamed Bouazizi",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Mohamed_Bouazizi",
+          "role": "origin"
+        },
+        {
+          "title": "Tunisian president says job riots 'not acceptable'",
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/world-africa-12087596",
+          "role": "origin"
+        },
+        {
+          "title": "Tunisia suicide protester Mohammed Bouazizi dies",
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/world-africa-12120228",
+          "role": "origin"
+        },
+        {
+          "title": "Tunisia: President Zine al-Abidine Ben Ali forced out",
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/world-africa-12195025",
+          "role": "origin"
+        },
+        {
+          "title": "Mohammed Bouazizi: the dutiful son whose death changed Tunisia's fate",
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2011/jan/20/tunisian-fruit-seller-mohammed-bouazizi",
+          "role": "origin"
+        },
+        {
+          "title": "Fedia Hamdi's slap which sparked a revolution 'didn't happen'",
+          "outlet": "The Observer",
+          "url": "https://www.theguardian.com/world/2011/apr/23/fedia-hamdi-slap-revolution-tunisia",
+          "role": "origin"
+        },
+        {
+          "title": "Tunisia revolt: Mohamed Bouazizi police suspect freed",
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/world-africa-13138301",
+          "role": "origin"
+        },
+        {
+          "title": "Tunisia drops case that sparked uprising",
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2011/4/19/tunisia-drops-case-that-sparked-uprising",
+          "role": "origin"
+        },
+        {
+          "title": "Tunisian Revolution",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Tunisian_Revolution",
+          "role": "context"
+        },
+        {
+          "title": "Zine El Abidine Ben Ali",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Zine_El_Abidine_Ben_Ali",
+          "role": "context"
+        },
+        {
+          "title": "Egypt crisis: President Hosni Mubarak resigns as leader",
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/world-middle-east-12433045",
+          "role": "context"
+        },
+        {
+          "title": "Ben Ali dehors: a protester's sign on Avenue Habib Bourguiba, Tunis, 14 January 2011 (photograph by Skotch 79, CC0)",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Zabadehors.JPG",
+          "role": "side"
+        },
+        {
+          "title": "President Ben Ali greets Secretary of State Condoleezza Rice in Tunis, 6 September 2008 (photograph by David Y. Lee, US Department of State)",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Secretary_Rice_With_Tunisian_President_Ben_Ali.jpg",
+          "role": "side"
+        }
+      ],
+      "path": "dispatches/2010-12-17-bouazizi-sets-himself-alight-in-sidi-bouzid/index.md",
+      "words": 1107
     },
     {
       "slug": "1995-12-14-dayton-peace-signed-in-paris",
