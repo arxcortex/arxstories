@@ -1,0 +1,33 @@
+{
+ "layout": "card",
+ "art": "art.jpg",
+ "desk": "ΛRX INTERCEPT",
+ "meta": "11 May 330 · Constantinople",
+ "title": "Constantine Dedicates Constantinople as the Roman Empire's New Eastern Capital",
+ "title_size": 48,
+ "dek": "On 11 May 330 Constantine consecrated rebuilt Byzantium as a New Rome on the Bosporus.",
+ "body": "It remained a Roman capital until the Ottoman conquest of 1453.",
+ "panels": [
+  {
+   "icon": "book",
+   "label": "Eusebius Wrote",
+   "text": "Eusebius of Caesarea wrote that Constantine consecrated the city to the martyrs' God and purged it of idols and blood sacrifice."
+  },
+  {
+   "icon": "scroll",
+   "label": "Zosimus Wrote",
+   "text": "Zosimus wrote that Constantine left Rome after scorning its rites and spent the public treasure on unnecessary buildings."
+  },
+  {
+   "icon": "scales",
+   "label": "The Stakes",
+   "text": "One cast the founding as a Christian capital, the other as an emperor's turn against Rome's gods. At stake: where power, revenue and faith would center."
+  }
+ ],
+ "focus": [
+  1000,
+  760
+ ],
+ "grade": "none",
+ "caption": "Hagia Sophia mosaic, 10th c. · photo public domain"
+}
