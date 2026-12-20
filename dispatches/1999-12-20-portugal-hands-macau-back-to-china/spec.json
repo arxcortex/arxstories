@@ -1,0 +1,33 @@
+{
+ "layout": "card",
+ "art": "art.jpg",
+ "desk": "ΛRX INTERCEPT",
+ "meta": "20 Dec 1999 · Macau",
+ "title": "Portugal Hands Macau Back to China, Ending 442 Years of Rule",
+ "title_size": 44,
+ "dek": "At midnight on 20 December 1999 Portugal lowered its flag over Macau, ending Europe's last territorial holding in Asia.",
+ "body": "Lisbon had offered to leave since 1974; Beijing held the clock until 1999.",
+ "panels": [
+  {
+   "icon": "crown",
+   "label": "Jiang Zemin Said",
+   "text": "China resumed sovereignty in a major step toward national reunification, calling the model an example for settling the Taiwan question."
+  },
+  {
+   "icon": "scroll",
+   "label": "Jorge Sampaio Said",
+   "text": "Portugal reiterated its commitment to Macau's autonomy under the 1987 Joint Declaration, backed by independent courts and the rule of law."
+  },
+  {
+   "icon": "scales",
+   "label": "The Stakes",
+   "text": "One cast the handover as reunification, the other as legal autonomy. Beneath both speeches, Beijing set the date and took Europe's last Asian enclave."
+  }
+ ],
+ "focus": [
+  1000,
+  560
+ ],
+ "grade": "warm",
+ "caption": "Largo do Senado, Macau · photo Emcc83 (CC BY-SA 4.0)"
+}
