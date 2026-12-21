@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 53,
+  "count": 54,
   "entries": [
     {
       "slug": "627-12-12-heraclius-routs-the-persians-at-nineveh",
@@ -3653,6 +3653,100 @@
       ],
       "path": "dispatches/1995-12-14-dayton-peace-signed-in-paris/index.md",
       "words": 1367
+    },
+    {
+      "slug": "1991-12-21-eleven-republics-sign-alma-ata-protocol-ending-ussr",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Eleven Republics Sign the Alma-Ata Protocol, Ending the Soviet Union",
+      "dek": "On 21 December 1991 eleven Soviet republic leaders met in Kazakhstan to expand the Commonwealth of Independent States and declare the USSR dead.",
+      "date": "1991-12-21",
+      "year": 1991,
+      "location": "Alma-Ata, Kazakhstan",
+      "coords": [
+        43.2389,
+        76.8897
+      ],
+      "severity": 5,
+      "card": "dispatches/1991-12-21-eleven-republics-sign-alma-ata-protocol-ending-ussr/card.png",
+      "art": "dispatches/1991-12-21-eleven-republics-sign-alma-ata-protocol-ending-ussr/art.jpg",
+      "pair": {
+        "left_label": "Boris Yeltsin Said",
+        "left": "Russian President Boris Yeltsin said the republics were fed up with the center and that the Commonwealth of Independent States would hold eleven independent states with no central government.",
+        "right_label": "Mikhail Gorbachev Said",
+        "right": "Soviet President Mikhail Gorbachev said the Alma-Ata decisions carried out a policy of dismembering the country and disuniting the state without a popular vote, a course with which he could not agree."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Republic leaders spoke of sovereign equality and peaceful transition; Gorbachev spoke of union unity and a popular mandate. Beneath both appeals, eleven capitals liquidated the Soviet center to seize ministries, borders and troops, while Russia secured the USSR's UN Security Council seat and unified nuclear command."
+      },
+      "tags": [
+        "ussr",
+        "soviet-union",
+        "alma-ata",
+        "cis",
+        "boris-yeltsin",
+        "mikhail-gorbachev",
+        "leonid-kravchuk",
+        "nursultan-nazarbayev",
+        "cold-war",
+        "sovereignty",
+        "20th-century"
+      ],
+      "sources": [
+        {
+          "title": "Alma-Ata Declaration (Alma-Ata, December 21, 1991)",
+          "outlet": "Executive Committee of the CIS",
+          "url": "https://eccis.org/en/page/178",
+          "role": "origin"
+        },
+        {
+          "title": "Text of Commonwealth of Independent States resolution on U.N.",
+          "outlet": "UPI Archives",
+          "url": "https://www.upi.com/Archives/1991/12/21/Text-of-Commonwealth-of-Independent-States-resolution-on-UN/9067693291600/",
+          "role": "origin"
+        },
+        {
+          "title": "Republics kill USSR, abolish Gorbachev's job",
+          "outlet": "UPI Archives",
+          "url": "https://www.upi.com/Archives/1991/12/21/Republics-kill-USSR-abolish-Gorbachevs-job/3537693291600/",
+          "role": "origin"
+        },
+        {
+          "title": "Mikhail Gorbachev: Resignation Speech (25 December 1991)",
+          "outlet": "World History Commons / Marxists Internet Archive",
+          "url": "https://www.marxists.org/archive/gorbachev/1991/december-25.htm",
+          "role": "origin"
+        },
+        {
+          "title": "Alma-Ata Protocol",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alma-Ata_Protocol",
+          "role": "context"
+        },
+        {
+          "title": "Alma-Ata Protocol",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Alma-Ata_Protocol",
+          "role": "context"
+        },
+        {
+          "title": "RIAN archive 41059 CIS heads of state.jpg",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:RIAN_archive_41059_CIS_heads_of_state.jpg",
+          "role": "image"
+        },
+        {
+          "title": "Palace of the Republic, Almaty 2022.jpg",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Republic,_Almaty_2022.jpg",
+          "role": "image"
+        }
+      ],
+      "path": "dispatches/1991-12-21-eleven-republics-sign-alma-ata-protocol-ending-ussr/index.md",
+      "words": 704
     },
     {
       "slug": "1907-08-31-britain-and-russia-split-persia-and-end-the-great-game",

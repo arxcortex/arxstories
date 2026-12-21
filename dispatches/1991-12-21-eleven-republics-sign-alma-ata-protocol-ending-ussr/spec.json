@@ -1,0 +1,33 @@
+{
+  "layout": "card",
+  "art": "art.jpg",
+  "desk": "ΛRX INTERCEPT",
+  "meta": "21 Dec 1991 · Alma-Ata",
+  "title": "Eleven Republics Sign the Alma-Ata Protocol, Ending the Soviet Union",
+  "title_size": 44,
+  "dek": "On 21 December 1991 eleven republic leaders met in Kazakhstan to expand the CIS and declare the USSR ceased to exist.",
+  "body": "Russia took the UN Security Council seat while Gorbachev lost the state beneath his office.",
+  "panels": [
+    {
+      "icon": "crown",
+      "label": "Boris Yeltsin Said",
+      "text": "The republics were fed up with the center, and the new commonwealth of eleven independent states would have no central government over them."
+    },
+    {
+      "icon": "scroll",
+      "label": "Mikhail Gorbachev Said",
+      "text": "The Alma-Ata decisions dismembered the country without a popular vote, and he could not agree with breaking up the union state."
+    },
+    {
+      "icon": "scales",
+      "label": "The Stakes",
+      "text": "Republic elites invoked independence and Gorbachev invoked constitutional unity; beneath both appeals, local capitals seized the union's assets and left Moscow's center empty."
+    }
+  ],
+  "focus": [
+    960,
+    420
+  ],
+  "grade": "warm",
+  "caption": "Kravchuk, Nazarbayev, Yeltsin & Shushkevich, Alma-Ata, 21 Dec 1991 · Dmitryi Donskoy (CC BY-SA 3.0)"
+}
