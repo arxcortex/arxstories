@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 54,
+  "count": 55,
   "entries": [
     {
       "slug": "627-12-12-heraclius-routs-the-persians-at-nineveh",
@@ -3747,6 +3747,108 @@
       ],
       "path": "dispatches/1991-12-21-eleven-republics-sign-alma-ata-protocol-ending-ussr/index.md",
       "words": 704
+    },
+    {
+      "slug": "1956-12-22-britain-and-france-pull-last-troops-from-port-said",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Britain and France Pull Last Troops From Port Said After U.S. Squeezes the Pound",
+      "dek": "On 22 December 1956 the last British and French troops evacuated Port Said after Washington blocked IMF sterling support until London set a withdrawal date.",
+      "date": "1956-12-22",
+      "year": 1956,
+      "location": "Port Said, Egypt",
+      "coords": [
+        31.2653,
+        32.3019
+      ],
+      "severity": 5,
+      "card": "dispatches/1956-12-22-britain-and-france-pull-last-troops-from-port-said/card.png",
+      "art": "dispatches/1956-12-22-britain-and-france-pull-last-troops-from-port-said/art.jpg",
+      "pair": {
+        "left_label": "Anthony Eden Said",
+        "left": "British Prime Minister Anthony Eden told Parliament the joint Anglo-French intervention was a temporary police action to separate Israeli and Egyptian combatants and protect the Suez Canal.",
+        "right_label": "Dwight D. Eisenhower Said",
+        "right": "U.S. President Dwight D. Eisenhower told Americans there could be no peace without law, and no law if Washington applied one code of international conduct to adversaries and another to its friends."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "London and Paris invoked canal security and international order; Washington invoked the UN Charter and equal law. Beneath both appeals, Britain and France tried to reassert imperial control over a vital oil chokepoint, and the United States used dollar liquidity and IMF access to prove European empires could no longer wage war without American permission."
+      },
+      "tags": [
+        "suez-crisis",
+        "port-said",
+        "egypt",
+        "britain",
+        "france",
+        "united-states",
+        "imf",
+        "sterling",
+        "gamal-abdel-nasser",
+        "anthony-eden",
+        "dwight-eisenhower",
+        "chokepoints",
+        "20th-century"
+      ],
+      "sources": [
+        {
+          "title": "First United Nations Emergency Force (UNEF I) — Background",
+          "outlet": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/unef1backgr2.html",
+          "role": "origin"
+        },
+        {
+          "title": "Middle East (Situation) — House of Commons Debate, 31 October 1956",
+          "outlet": "UK Parliament Hansard",
+          "url": "https://api.parliament.uk/historic-hansard/commons/1956/oct/31/middle-east-situation",
+          "role": "origin"
+        },
+        {
+          "title": "Gold and Dollar Reserves and Economic Situation — House of Commons Debate, 4 December 1956",
+          "outlet": "UK Parliament Hansard",
+          "url": "https://api.parliament.uk/historic-hansard/commons/1956/dec/04/gold-and-dollar-reserves-and-economic",
+          "role": "origin"
+        },
+        {
+          "title": "Radio and Television Report to the American People on the Developments in Eastern Europe and the Middle East (31 October 1956)",
+          "outlet": "The American Presidency Project",
+          "url": "https://www.presidency.ucsb.edu/documents/radio-and-television-report-the-american-people-the-developments-eastern-europe-and-the",
+          "role": "origin"
+        },
+        {
+          "title": "Was Suez in 1956 the First Financial Crisis of the Twenty-First Century?",
+          "outlet": "IMF Finance & Development (James M. Boughton, September 2001)",
+          "url": "https://www.imf.org/external/pubs/ft/fandd/2001/09/boughton.htm",
+          "role": "context"
+        },
+        {
+          "title": "Suez Crisis",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Suez_Crisis",
+          "role": "context"
+        },
+        {
+          "title": "Suez Crisis",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Suez_Crisis",
+          "role": "context"
+        },
+        {
+          "title": "British tanks in Port Said.jpg",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:British_tanks_in_Port_Said.jpg",
+          "role": "image"
+        },
+        {
+          "title": "British carriers during Suez Crisis 1956.jpg",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:British_carriers_during_Suez_Crisis_1956.jpg",
+          "role": "image"
+        }
+      ],
+      "path": "dispatches/1956-12-22-britain-and-france-pull-last-troops-from-port-said/index.md",
+      "words": 771
     },
     {
       "slug": "1907-08-31-britain-and-russia-split-persia-and-end-the-great-game",
