@@ -1,0 +1,33 @@
+{
+  "layout": "card",
+  "art": "art.jpg",
+  "desk": "ΛRX INTERCEPT",
+  "meta": "22 Dec 1956 · Port Said",
+  "title": "Britain and France Pull Last Troops From Port Said After U.S. Squeezes the Pound",
+  "title_size": 42,
+  "dek": "On 22 December 1956 the last British and French troops evacuated Port Said after Washington blocked IMF sterling support until London set a withdrawal date.",
+  "body": "Egypt kept the Suez Canal, and American financial leverage broke European imperial autonomy.",
+  "panels": [
+    {
+      "icon": "crown",
+      "label": "Anthony Eden Said",
+      "text": "The Anglo-French intervention was a temporary police action to separate the combatants and keep the Suez Canal open."
+    },
+    {
+      "icon": "scroll",
+      "label": "Dwight D. Eisenhower Said",
+      "text": "There can be no peace without law, and no law if Washington invokes one code for adversaries and another for its friends."
+    },
+    {
+      "icon": "scales",
+      "label": "The Stakes",
+      "text": "London and Paris invoked canal security and Washington invoked international law; beneath both appeals, U.S. dollar leverage ended independent European imperial war."
+    }
+  ],
+  "focus": [
+    650,
+    380
+  ],
+  "grade": "warm",
+  "caption": "British troops and armour in Port Said, Nov 1956 · Wikimedia Commons (Public Domain)"
+}
