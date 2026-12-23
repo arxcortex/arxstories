@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 55,
+  "count": 56,
   "entries": [
     {
       "slug": "627-12-12-heraclius-routs-the-persians-at-nineveh",
@@ -3849,6 +3849,107 @@
       ],
       "path": "dispatches/1956-12-22-britain-and-france-pull-last-troops-from-port-said/index.md",
       "words": 771
+    },
+    {
+      "slug": "1913-12-23-wilson-signs-the-federal-reserve-act",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Wilson Signs the Federal Reserve Act, Forging a Public-Private Central Bank",
+      "dek": "On 23 December 1913 Woodrow Wilson signed the Federal Reserve Act into law, creating twelve private regional reserve banks under a presidentially appointed board in Washington.",
+      "date": "1913-12-23",
+      "year": 1913,
+      "location": "Washington, D.C., United States",
+      "coords": [
+        38.8977,
+        -77.0365
+      ],
+      "severity": 5,
+      "card": "dispatches/1913-12-23-wilson-signs-the-federal-reserve-act/card.png",
+      "art": "dispatches/1913-12-23-wilson-signs-the-federal-reserve-act/art.jpg",
+      "pair": {
+        "left_label": "Woodrow Wilson Said",
+        "left": "President Woodrow Wilson told Congress that control of banking and currency must be public and vested in the government, so banks serve as instruments rather than masters of business.",
+        "right_label": "Elihu Root Said",
+        "right": "New York Republican Senator Elihu Root warned the Senate that backing Federal Reserve notes with U.S. government credit created an expansive, inflationary currency rather than an elastic one."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Democrats invoked public control over the Money Trust; Republicans invoked sound money against political inflation. Beneath both appeals, Congress replaced J.P. Morgan's private crisis rule with a permanent public-private banking cartel."
+      },
+      "tags": [
+        "federal-reserve-act",
+        "central-banking",
+        "woodrow-wilson",
+        "carter-glass",
+        "elihu-root",
+        "nelson-aldrich",
+        "jp-morgan",
+        "panic-of-1907",
+        "jekyll-island",
+        "money-power",
+        "united-states",
+        "20th-century"
+      ],
+      "sources": [
+        {
+          "title": "The Senate Passes the Federal Reserve Act (December 23, 1913)",
+          "outlet": "U.S. Senate Historical Office",
+          "url": "https://www.senate.gov/artandhistory/history/minute/Senate_Passes_the_Federal_Reserve_Act.htm",
+          "role": "origin"
+        },
+        {
+          "title": "June 23, 1913: Message Regarding Banking System",
+          "outlet": "Miller Center, University of Virginia",
+          "url": "https://millercenter.org/the-presidency/presidential-speeches/june-23-1913-message-regarding-banking-system",
+          "role": "origin"
+        },
+        {
+          "title": "Federal Reserve Act (Pub. L. 63-43, 38 Stat. 251)",
+          "outlet": "FRASER, Federal Reserve Bank of St. Louis",
+          "url": "https://fraser.stlouisfed.org/title/federal-reserve-act-975",
+          "role": "origin"
+        },
+        {
+          "title": "Federal Reserve Act Signed into Law",
+          "outlet": "Federal Reserve History (Federal Reserve Bank of Kansas City)",
+          "url": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed",
+          "role": "context"
+        },
+        {
+          "title": "A Prescient Critic of the Fed",
+          "outlet": "Foundation for Economic Education (George Selgin, 9 October 2015)",
+          "url": "https://fee.org/articles/one-senator-saw-the-problem-with-the-fed-before-it-was-created/",
+          "role": "context"
+        },
+        {
+          "title": "Federal Reserve Act",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Federal_Reserve_Act",
+          "role": "context"
+        },
+        {
+          "title": "Federal Reserve Act",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Federal_Reserve_Act",
+          "role": "context"
+        },
+        {
+          "title": "Pres. Wilson--Cabinet of 1913.jpg",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Pres._Wilson--Cabinet_of_1913.jpg",
+          "role": "image"
+        },
+        {
+          "title": "1907 Panic.png",
+          "outlet": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:1907_Panic.png",
+          "role": "image"
+        }
+      ],
+      "path": "dispatches/1913-12-23-wilson-signs-the-federal-reserve-act/index.md",
+      "words": 764
     },
     {
       "slug": "1907-08-31-britain-and-russia-split-persia-and-end-the-great-game",

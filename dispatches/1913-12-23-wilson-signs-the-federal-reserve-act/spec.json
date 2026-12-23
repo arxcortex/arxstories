@@ -1,0 +1,33 @@
+{
+  "layout": "card",
+  "art": "art.jpg",
+  "desk": "ΛRX INTERCEPT",
+  "meta": "23 Dec 1913 · Washington, D.C.",
+  "title": "Wilson Signs the Federal Reserve Act, Forging a Public-Private Central Bank",
+  "title_size": 42,
+  "dek": "On 23 December 1913 Woodrow Wilson signed the Federal Reserve Act into law, creating twelve private regional reserve banks under a presidentially appointed board in Washington.",
+  "body": "Six years after J.P. Morgan bailed out Wall Street alone, Congress created America's central bank.",
+  "panels": [
+    {
+      "icon": "crown",
+      "label": "Woodrow Wilson Said",
+      "text": "Control of banking and currency must be public and vested in the government, so banks serve as instruments rather than masters of business."
+    },
+    {
+      "icon": "scroll",
+      "label": "Elihu Root Said",
+      "text": "Backing Federal Reserve notes with U.S. government credit creates an expansive, inflationary currency rather than a truly elastic one."
+    },
+    {
+      "icon": "scales",
+      "label": "The Stakes",
+      "text": "Democrats invoked public control and Republicans invoked sound money; beneath both appeals, Congress forged a permanent public-private banking cartel."
+    }
+  ],
+  "focus": [
+    740,
+    420
+  ],
+  "grade": "warm",
+  "caption": "President Woodrow Wilson and his Cabinet, 1913 · Wikimedia Commons (Public Domain)"
+}
