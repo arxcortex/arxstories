@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 56,
+  "count": 57,
   "entries": [
     {
       "slug": "627-12-12-heraclius-routs-the-persians-at-nineveh",
@@ -4052,6 +4052,114 @@
       ],
       "path": "dispatches/1907-08-31-britain-and-russia-split-persia-and-end-the-great-game/index.md",
       "words": 791
+    },
+    {
+      "slug": "1814-12-24-britain-and-america-sign-the-treaty-of-ghent",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Britain and America Sign the Treaty of Ghent, Ending the War of 1812",
+      "dek": "On 24 December 1814, British and American envoys signed the Treaty of Ghent, restoring prewar borders and ending the War of 1812.",
+      "date": "1814-12-24",
+      "year": 1814,
+      "location": "Ghent, United Netherlands (now Belgium)",
+      "coords": [
+        51.0543,
+        3.7174
+      ],
+      "severity": 5,
+      "card": "dispatches/1814-12-24-britain-and-america-sign-the-treaty-of-ghent/card.png",
+      "art": "dispatches/1814-12-24-britain-and-america-sign-the-treaty-of-ghent/art.jpg",
+      "pair": {
+        "left_label": "Lord Liverpool Said",
+        "left": "British Prime Minister Lord Liverpool told Foreign Secretary Lord Castlereagh that Britain would not continue the war to obtain or secure any acquisition of territory, if all other points could be settled.",
+        "right_label": "John Quincy Adams Said",
+        "right": "American commissioner John Quincy Adams argued that bringing Britain's Indigenous allies into a bilateral peace treaty had no precedent and would mean abandoning U.S. sovereign claims over Indigenous territory."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "London invoked protection for its Indigenous allies and the security of Canada; Washington invoked sovereignty over the lands inside its borders. Beneath both appeals, two exhausted governments settled for the prewar map, and the Native nations that Britain had promised to shield lost their sponsor."
+      },
+      "tags": [
+        "treaty-of-ghent",
+        "war-of-1812",
+        "united-states",
+        "great-britain",
+        "john-quincy-adams",
+        "henry-clay",
+        "albert-gallatin",
+        "lord-liverpool",
+        "impressment",
+        "indigenous-buffer-state",
+        "battle-of-new-orleans",
+        "hartford-convention",
+        "19th-century"
+      ],
+      "sources": [
+        {
+          "title": "Treaty of Ghent (1814)",
+          "outlet": "U.S. National Archives",
+          "url": "https://www.archives.gov/milestone-documents/treaty-of-ghent",
+          "role": "origin"
+        },
+        {
+          "title": "Diary entry, 24 December 1814",
+          "outlet": "John Quincy Adams Digital Diary, Massachusetts Historical Society",
+          "url": "https://www.primarysourcecoop.org/publications/jqa/document/jqadiaries-v29-1814-12-p174--entry24?navmode=chronological",
+          "role": "origin"
+        },
+        {
+          "title": "The Senate Approves for Ratification the Treaty of Ghent (February 16, 1815)",
+          "outlet": "U.S. Senate Historical Office",
+          "url": "https://www.senate.gov/about/powers-procedures/treaties/senate-approves-treaty-of-ghent.htm",
+          "role": "origin"
+        },
+        {
+          "title": "War of 1812–1815",
+          "outlet": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1801-1829/war-of-1812",
+          "role": "context"
+        },
+        {
+          "title": "The Treaty of Ghent (Prologue, Winter 2014)",
+          "outlet": "U.S. National Archives",
+          "url": "https://www.archives.gov/publications/prologue/2014/winter/poh-treaty-of-ghent",
+          "role": "context"
+        },
+        {
+          "title": "The Treaty of Ghent: Ending the War of 1812",
+          "outlet": "American Battlefield Trust",
+          "url": "https://www.battlefields.org/learn/articles/treaty-ghent-ending-war-1812",
+          "role": "context"
+        },
+        {
+          "title": "Treaty of Ghent",
+          "outlet": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Ghent",
+          "role": "context"
+        },
+        {
+          "title": "Treaty of Ghent",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Treaty_of_Ghent",
+          "role": "context"
+        },
+        {
+          "title": "Signing the Treaty of Ghent.JPG",
+          "outlet": "Wikimedia Commons (Smithsonian American Art Museum)",
+          "url": "https://commons.wikimedia.org/wiki/File:Signing_the_Treaty_of_Ghent.JPG",
+          "role": "image"
+        },
+        {
+          "title": "Signatures, Treaty of Ghent, December 24, 1814 (LCCN 2016870852)",
+          "outlet": "Library of Congress via Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Signatures,_Treaty_of_Ghent,_December_24,_1814_LCCN2016870852.jpg",
+          "role": "image"
+        }
+      ],
+      "path": "dispatches/1814-12-24-britain-and-america-sign-the-treaty-of-ghent/index.md",
+      "words": 902
     },
     {
       "slug": "1791-12-15-virginia-ratifies-the-bill-of-rights",
