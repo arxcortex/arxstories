@@ -1,0 +1,33 @@
+{
+  "layout": "card",
+  "art": "art.jpg",
+  "desk": "ΛRX INTERCEPT",
+  "meta": "24 Dec 1814 · Ghent",
+  "title": "Britain and America Sign the Treaty of Ghent, Ending the War of 1812",
+  "title_size": 42,
+  "dek": "On 24 December 1814, British and American envoys signed the Treaty of Ghent, restoring prewar borders and ending the War of 1812.",
+  "body": "Britain dropped its Indian buffer state, America dropped impressment, and the borders returned to 1812.",
+  "panels": [
+    {
+      "icon": "crown",
+      "label": "Lord Liverpool Said",
+      "text": "Britain would not continue the war to obtain or secure any acquisition of territory, if all other points could be settled."
+    },
+    {
+      "icon": "scroll",
+      "label": "John Quincy Adams Said",
+      "text": "Bringing Britain's Indigenous allies into a bilateral peace treaty had no precedent and would abandon U.S. sovereign claims over their lands."
+    },
+    {
+      "icon": "scales",
+      "label": "The Stakes",
+      "text": "London invoked its Indigenous allies and Washington invoked sovereignty; beneath both appeals, two exhausted governments settled for the prewar map."
+    }
+  ],
+  "focus": [
+    560,
+    380
+  ],
+  "grade": "warm",
+  "caption": "The Signing of the Treaty of Ghent, Christmas Eve, 1814, by Amédée Forestier · Wikimedia Commons (Public Domain)"
+}
