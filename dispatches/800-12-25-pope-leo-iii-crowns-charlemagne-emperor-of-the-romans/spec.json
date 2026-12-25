@@ -1,0 +1,33 @@
+{
+  "layout": "card",
+  "art": "art.jpg",
+  "desk": "ΛRX INTERCEPT",
+  "meta": "25 Dec 800 · Rome",
+  "title": "Pope Leo III Crowns Charlemagne Emperor of the Romans on Christmas Day",
+  "title_size": 42,
+  "dek": "On 25 December 800, Pope Leo III crowned the Frankish king Charlemagne emperor during Christmas Mass in St Peter's Basilica in Rome, reviving the imperial title in the West.",
+  "body": "Rome acclaimed Charles Augustus, emperor of the Romans, and Constantinople took the new title ill.",
+  "panels": [
+    {
+      "icon": "crown",
+      "label": "The Annals of Lorsch Said",
+      "text": "Charles ought to be named emperor, since the imperial title had become extinct among the Greeks and a woman held it, and since he held Rome."
+    },
+    {
+      "icon": "scroll",
+      "label": "Einhard Wrote",
+      "text": "Charles at first disliked the titles of Emperor and Augustus, and the Roman emperors of the East took his assumption of them very ill."
+    },
+    {
+      "icon": "scales",
+      "label": "The Stakes",
+      "text": "Rome invoked the judgment of pope and people; Constantinople invoked its sole Roman claim. Beneath both, a pope crowned the king whose arms had restored him."
+    }
+  ],
+  "focus": [
+    820,
+    420
+  ],
+  "grade": "warm",
+  "caption": "Die Kaiserkrönung Karls des Großen, by Friedrich Kaulbach · Wikimedia Commons (Public Domain)"
+}
