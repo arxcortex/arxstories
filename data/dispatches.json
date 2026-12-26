@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 58,
+  "count": 59,
   "entries": [
     {
       "slug": "800-12-25-pope-leo-iii-crowns-charlemagne-emperor-of-the-romans",
@@ -4527,6 +4527,119 @@
       ],
       "path": "dispatches/1787-09-17-thirty-nine-delegates-sign-the-us-constitution/index.md",
       "words": 735
+    },
+    {
+      "slug": "1776-12-26-washington-crosses-the-delaware-and-routs-the-hessians-at-trenton",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Washington Crosses the Delaware and Routs the Hessians at Trenton",
+      "dek": "On 26 December 1776, George Washington led 2,400 Continentals across the ice-choked Delaware and captured Trenton's Hessian garrison five days before enlistments expired.",
+      "date": "1776-12-26",
+      "year": 1776,
+      "location": "Trenton, New Jersey",
+      "coords": [
+        40.2206,
+        -74.7597
+      ],
+      "severity": 5,
+      "card": "dispatches/1776-12-26-washington-crosses-the-delaware-and-routs-the-hessians-at-trenton/card.png",
+      "art": "dispatches/1776-12-26-washington-crosses-the-delaware-and-routs-the-hessians-at-trenton/art.jpg",
+      "pair": {
+        "left_label": "Washington Reported",
+        "left": "George Washington wrote to Congress on 27 December that his columns forced Trenton's outguards at 8 a.m., surrounded three Hessian regiments, and took 23 officers and 886 men plus Colonel Johann Rall and seven other wounded officers, losing only two officers and one or two privates wounded.",
+        "right_label": "Howe Reported",
+        "right": "General Sir William Howe wrote to Lord George Germain on 29 December that Colonel Rall had quitted his post to attack the rebels, been wounded, and lost his own and Knyphausen's regiments as prisoners, putting Hessian prisoners and missing at roughly 700."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Congress framed the winter campaign as a defense of civil liberty against ministerial subjugation, while London framed its German auxiliaries and Jersey posts as the swift pacification of an unlawful rebellion. Beneath both claims, the Crown's hired regiments and winter quarters collided with a rebel army five days from dissolution, and one morning's haul of prisoners and brass guns kept the Continental command solvent."
+      },
+      "tags": [
+        "battle-of-trenton",
+        "george-washington",
+        "crossing-the-delaware",
+        "hessians",
+        "johann-rall",
+        "william-howe",
+        "continental-army",
+        "american-revolution",
+        "new-jersey",
+        "mercantilism",
+        "military-contracting",
+        "wartime-finance"
+      ],
+      "sources": [
+        {
+          "title": "George Washington to John Hancock, 27 December 1776",
+          "outlet": "Founders Online, National Archives",
+          "url": "https://founders.archives.gov/documents/Washington/03-07-02-0355",
+          "role": "origin"
+        },
+        {
+          "title": "John Hancock to George Washington, 27 December 1776 (with Congressional Resolves)",
+          "outlet": "Founders Online, National Archives",
+          "url": "https://founders.archives.gov/documents/Washington/03-07-02-0356",
+          "role": "origin"
+        },
+        {
+          "title": "George Washington to Robert Morris, 27 December 1776",
+          "outlet": "Founders Online, National Archives",
+          "url": "https://founders.archives.gov/documents/Washington/03-07-02-0357",
+          "role": "origin"
+        },
+        {
+          "title": "The London Gazette, Issue 11747 (Extracts of General Sir William Howe's Dispatch of 29 December 1776)",
+          "outlet": "The London Gazette, 22–25 February 1777",
+          "url": "https://www.thegazette.co.uk/London/issue/11747/data.pdf",
+          "role": "origin"
+        },
+        {
+          "title": "The Hessians and the Other German Auxiliaries of Great Britain in the Revolutionary War: The Treaties",
+          "outlet": "Edward J. Lowell (1884), via Wikisource",
+          "url": "https://en.wikisource.org/wiki/The_Hessians_and_the_other_German_auxiliaries_of_Great_Britain_in_the_revolutionary_war/2_The_Treaties",
+          "role": "context"
+        },
+        {
+          "title": "Battle of Trenton",
+          "outlet": "George Washington's Mount Vernon",
+          "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/battle-of-trenton",
+          "role": "context"
+        },
+        {
+          "title": "Trenton Battle Facts and Summary",
+          "outlet": "American Battlefield Trust",
+          "url": "https://www.battlefields.org/learn/revolutionary-war/battles/trenton",
+          "role": "context"
+        },
+        {
+          "title": "Johann Gottlieb Rall: Tactical Negligence or Personal Negligence at Trenton?",
+          "outlet": "Journal of the American Revolution",
+          "url": "https://allthingsliberty.com/2023/02/johann-gottlieb-rall-tactical-negligence-or-personal-negligence-at-trenton/",
+          "role": "context"
+        },
+        {
+          "title": "Battle of Trenton",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Battle_of_Trenton",
+          "role": "context"
+        },
+        {
+          "title": "Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851.jpg",
+          "outlet": "Wikimedia Commons (Metropolitan Museum of Art, Public Domain)",
+          "url": "https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_by_Emanuel_Leutze,_MMA-NYC,_1851.jpg",
+          "role": "image"
+        },
+        {
+          "title": "The Capture of the Hessians at Trenton, Study by John Trumbull.jpg",
+          "outlet": "Wikimedia Commons (Yale University Art Gallery, Public Domain)",
+          "url": "https://commons.wikimedia.org/wiki/File:The_Capture_of_the_Hessians_at_Trenton,_Study_by_John_Trumbull.jpg",
+          "role": "image"
+        }
+      ],
+      "path": "dispatches/1776-12-26-washington-crosses-the-delaware-and-routs-the-hessians-at-trenton/index.md",
+      "words": 885
     },
     {
       "slug": "1773-12-16-bostonians-throw-east-india-company-tea",
