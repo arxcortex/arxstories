@@ -1,0 +1,33 @@
+{
+  "layout": "card",
+  "art": "art.jpg",
+  "desk": "ΛRX INTERCEPT",
+  "meta": "26 Dec 1776 · Trenton",
+  "title": "Washington Crosses the Delaware and Routs the Hessians at Trenton",
+  "title_size": 38,
+  "dek": "On 26 December 1776, George Washington led 2,400 Continentals across the ice-choked Delaware and captured Trenton's Hessian garrison five days before enlistments expired.",
+  "body": "Two columns struck Trenton at 8 a.m. in snow and hail, taking 900 Hessian prisoners and six brass guns.",
+  "panels": [
+    {
+      "icon": "scroll",
+      "label": "Washington Reported",
+      "text": "Two divisions forced Trenton's outguards at 8 a.m. and took 23 officers and 886 men plus Colonel Rall wounded, losing only two officers and one or two privates wounded."
+    },
+    {
+      "icon": "shield",
+      "label": "Howe Reported",
+      "text": "Colonel Rall quitted his post to attack the rebels, was wounded, and lost his own and Knyphausen's regiments as prisoners — roughly 700 men captured or missing."
+    },
+    {
+      "icon": "scales",
+      "label": "The Stakes",
+      "text": "Congress invoked civil liberty; London invoked pacification. Beneath both, hired regiments met a rebel army five days from dissolution, keeping the cause solvent."
+    }
+  ],
+  "focus": [
+    1000,
+    480
+  ],
+  "grade": "warm",
+  "caption": "Washington Crossing the Delaware, by Emanuel Leutze, 1851 · Metropolitan Museum of Art / Wikimedia Commons (Public Domain)"
+}
