@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 59,
+  "count": 60,
   "entries": [
     {
       "slug": "800-12-25-pope-leo-iii-crowns-charlemagne-emperor-of-the-romans",
@@ -3849,6 +3849,109 @@
       ],
       "path": "dispatches/1991-12-21-eleven-republics-sign-alma-ata-protocol-ending-ussr/index.md",
       "words": 704
+    },
+    {
+      "slug": "1979-12-27-soviet-special-forces-storm-tajbeg-palace-and-kill-amin",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Soviet Special Forces Storm Tajbeg Palace and Kill Hafizullah Amin",
+      "dek": "On 27 December 1979, KGB and GRU teams stormed Kabul's Tajbeg Palace, killed Afghan President Hafizullah Amin, and installed Babrak Karmal, opening the Soviet–Afghan War.",
+      "date": "1979-12-27",
+      "year": 1979,
+      "location": "Kabul, Afghanistan",
+      "coords": [
+        34.4547,
+        69.1131
+      ],
+      "severity": 5,
+      "card": "dispatches/1979-12-27-soviet-special-forces-storm-tajbeg-palace-and-kill-amin/card.png",
+      "art": "dispatches/1979-12-27-soviet-special-forces-storm-tajbeg-palace-and-kill-amin/art.jpg",
+      "pair": {
+        "left_label": "Moscow Announced",
+        "left": "TASS and Kabul Radio announced that Afghan forces had tried and executed Hafizullah Amin for crimes against the state, and Leonid Brezhnev congratulated Babrak Karmal on defending 'the gains of the April revolution' under a fraternal invitation.",
+        "right_label": "Washington Responded",
+        "right": "President Jimmy Carter told reporters on 28 December that Soviet military intervention had overthrown Afghanistan's government and executed its president, calling the action 'gross interference' and a 'perversion of the United Nations' Charter."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Moscow framed the airlift and palace raid as fraternal treaty aid to a threatened socialist neighbor, while Washington framed it as naked aggression against a nonaligned Muslim state. Beneath both claims, KGB chief Yuri Andropov feared an Afghan client flipping toward Washington after the Shah fell in Iran, and a 40-minute palace kill locked the Red Army into a nine-year war."
+      },
+      "tags": [
+        "operation-storm-333",
+        "operation-baikal-79",
+        "tajbeg-palace",
+        "hafizullah-amin",
+        "babrak-karmal",
+        "leonid-brezhnev",
+        "yuri-andropov",
+        "jimmy-carter",
+        "soviet-afghan-war",
+        "kgb",
+        "gru",
+        "kabul",
+        "cold-war",
+        "regime-change"
+      ],
+      "sources": [
+        {
+          "title": "Remarks to Reporters on American Hostages in Iran and Soviet Intervention in Afghanistan, 28 December 1979",
+          "outlet": "The American Presidency Project (Jimmy Carter)",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-reporters-american-hostages-iran-and-soviet-intervention-afghanistan",
+          "role": "origin"
+        },
+        {
+          "title": "Leonid Brezhnev, Congratulations to Comrade Babrak Karmal (TASS, 30 December 1979)",
+          "outlet": "Seventeen Moments in Soviet History, Michigan State University",
+          "url": "https://soviethistory.msu.edu/1980/invasion-of-afghanistan/invasion-of-afghanistan-texts/brezhnev-congratulates-karmal",
+          "role": "origin"
+        },
+        {
+          "title": "Report on the Situation in Afghanistan, Gromyko, Andropov, Ustinov, and Ponomarev to CPSU CC, 27–28 December 1979",
+          "outlet": "Wilson Center Digital Archive",
+          "url": "https://digitalarchive.wilsoncenter.org/document/report-situation-afghanistan-gromyko-andropov-ustinov-and-ponomarev-cpsu-cc-27-28-december",
+          "role": "origin"
+        },
+        {
+          "title": "Personal Memorandum, Yuri Andropov to Leonid Brezhnev, December 1979",
+          "outlet": "Wilson Center Digital Archive",
+          "url": "https://digitalarchive.wilsoncenter.org/document/personal-memorandum-andropov-brezhnev",
+          "role": "origin"
+        },
+        {
+          "title": "The Soviet Invasion of Afghanistan, 1979: Declassified U.S. and Soviet Documents",
+          "outlet": "National Security Archive, George Washington University",
+          "url": "https://nsarchive.gwu.edu/briefing-book/afghanistan-russia-programs/2019-01-29/soviet-invasion-afghanistan-1979-not-trumps-terrorists-nor-zbigs-warm-water-ports",
+          "role": "context"
+        },
+        {
+          "title": "Operation Baikal-79",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/operation_baikal_79",
+          "role": "context"
+        },
+        {
+          "title": "United Nations General Assembly Resolution ES-6/2, 14 January 1980",
+          "outlet": "United Nations Digital Library",
+          "url": "https://digitallibrary.un.org/record/616935",
+          "role": "context"
+        },
+        {
+          "title": "Dvorec 27 12 79.jpg",
+          "outlet": "Andrei Abramov, via Wikimedia Commons (CC BY 3.0)",
+          "url": "https://commons.wikimedia.org/wiki/File:Dvorec_27_12_79.jpg",
+          "role": "context"
+        },
+        {
+          "title": "TajbegPalaceKabul.JPG",
+          "outlet": "ArminWenger, via Wikimedia Commons (Public Domain)",
+          "url": "https://commons.wikimedia.org/wiki/File:TajbegPalaceKabul.JPG",
+          "role": "context"
+        }
+      ],
+      "path": "dispatches/1979-12-27-soviet-special-forces-storm-tajbeg-palace-and-kill-amin/index.md",
+      "words": 822
     },
     {
       "slug": "1956-12-22-britain-and-france-pull-last-troops-from-port-said",

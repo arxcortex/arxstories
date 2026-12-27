@@ -1,0 +1,33 @@
+{
+  "layout": "card",
+  "art": "art.jpg",
+  "desk": "ΛRX INTERCEPT",
+  "meta": "27 Dec 1979 · Kabul",
+  "title": "Soviet Special Forces Storm Tajbeg Palace and Kill Hafizullah Amin",
+  "title_size": 38,
+  "dek": "On 27 December 1979, KGB and GRU teams stormed Kabul's Tajbeg Palace, killed Afghan President Hafizullah Amin, and installed Babrak Karmal, opening the Soviet–Afghan War.",
+  "body": "In a 40-minute raid, 660 KGB, GRU, and airborne troops killed Amin and opened a nine-year war.",
+  "panels": [
+    {
+      "icon": "scroll",
+      "label": "Moscow Announced",
+      "text": "TASS and Kabul Radio said Afghan forces tried and executed Amin, and Brezhnev congratulated Babrak Karmal on defending 'the gains of the April revolution' under a fraternal invitation."
+    },
+    {
+      "icon": "shield",
+      "label": "Washington Responded",
+      "text": "Jimmy Carter told reporters on 28 December that Soviet troops had overthrown Afghanistan's government and executed its president, calling it a 'perversion of the United Nations' Charter."
+    },
+    {
+      "icon": "scales",
+      "label": "The Stakes",
+      "text": "Moscow invoked fraternal treaty aid; Washington invoked nonaligned sovereignty. Beneath both, Andropov feared an Afghan flip to the West and locked the Red Army into a nine-year war."
+    }
+  ],
+  "focus": [
+    760,
+    470
+  ],
+  "grade": "warm",
+  "caption": "Tajbeg Palace after the 27 December 1979 assault, by Andrei Abramov · Wikimedia Commons (CC BY 3.0)"
+}
