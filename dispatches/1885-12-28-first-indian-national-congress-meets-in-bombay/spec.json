@@ -1,0 +1,33 @@
+{
+  "layout": "card",
+  "art": "art.jpg",
+  "desk": "ΛRX INTERCEPT",
+  "meta": "28 Dec 1885 · Bombay",
+  "title": "Seventy-Two Delegates Open the First Indian National Congress in Bombay",
+  "title_size": 38,
+  "dek": "On 28 December 1885, 72 delegates opened the first Indian National Congress in Bombay, asking for elected councils, civil service exams in India, and lower military spending.",
+  "body": "W. C. Bonnerjee presided as 72 delegates passed nine resolutions and pledged loyalty to the Crown.",
+  "panels": [
+    {
+      "icon": "scroll",
+      "label": "Congress Declared",
+      "text": "Bonnerjee said the delegates were loyal well-wishers of the British Government and desired only that its basis be widened and the people have their proper and legitimate share in it."
+    },
+    {
+      "icon": "shield",
+      "label": "Dufferin Answered",
+      "text": "In 1888 Viceroy Lord Dufferin said the Government would not let this microscopic minority control the empire's administration, and denied that it represented the people of India."
+    },
+    {
+      "icon": "scales",
+      "label": "The Stakes",
+      "text": "Congress invoked loyal petitioning; Dufferin invoked a microscopic minority. Beneath both, civil service posts, budgets, and military spending stayed in British hands."
+    }
+  ],
+  "focus": [
+    530,
+    330
+  ],
+  "grade": "warm",
+  "caption": "Delegates to the first Indian National Congress, Bombay, 1885 · Wikimedia Commons (Public Domain)"
+}

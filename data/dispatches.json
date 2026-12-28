@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 60,
+  "count": 61,
   "entries": [
     {
       "slug": "800-12-25-pope-leo-iii-crowns-charlemagne-emperor-of-the-romans",
@@ -4257,6 +4257,101 @@
       ],
       "path": "dispatches/1907-08-31-britain-and-russia-split-persia-and-end-the-great-game/index.md",
       "words": 791
+    },
+    {
+      "slug": "1885-12-28-first-indian-national-congress-meets-in-bombay",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Seventy-Two Delegates Open the First Indian National Congress in Bombay",
+      "dek": "On 28 December 1885, 72 delegates opened the first Indian National Congress in Bombay, asking for elected councils, civil service exams in India, and lower military spending.",
+      "date": "1885-12-28",
+      "year": 1885,
+      "location": "Bombay, India",
+      "coords": [
+        18.962,
+        72.809
+      ],
+      "severity": 4,
+      "card": "dispatches/1885-12-28-first-indian-national-congress-meets-in-bombay/card.png",
+      "art": "dispatches/1885-12-28-first-indian-national-congress-meets-in-bombay/art.jpg",
+      "pair": {
+        "left_label": "Congress Declared",
+        "left": "President W. C. Bonnerjee told the delegates that there were no more thoroughly loyal well-wishers of the British Government than himself and his colleagues, and that they desired only that the basis of the Government should be widened and the people have their proper and legitimate share in it.",
+        "right_label": "Dufferin Answered",
+        "right": "Viceroy Lord Dufferin said at Calcutta's St. Andrew's Dinner on 30 November 1888 that the British Government would not allow this microscopic minority to control the administration of the empire, and that it was a groundless contention that the educated class represented the people of India."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "The delegates framed the Congress as loyal constitutional petitioning by men grateful for British order and education, while Viceroy Lord Dufferin framed its educated leaders as a microscopic minority with no claim to speak for India. Beneath both claims, the covenanted civil service, the budgets, and military spending stayed in British hands, and the annual Congress gave India's English-educated professionals a standing platform to contest them."
+      },
+      "tags": [
+        "indian-national-congress",
+        "bombay",
+        "w-c-bonnerjee",
+        "allan-octavian-hume",
+        "dadabhai-naoroji",
+        "lord-dufferin",
+        "lala-lajpat-rai",
+        "indian-civil-service",
+        "british-raj",
+        "colonial-administration",
+        "indian-nationalism",
+        "elites"
+      ],
+      "sources": [
+        {
+          "title": "Proceedings of the First Indian National Congress Held at Bombay, 28th, 29th and 30th December 1885 (Second Edition, Madras, 1905)",
+          "outlet": "Indian National Congress, via Internet Archive",
+          "url": "https://archive.org/details/FirstIndianNationalCongress",
+          "role": "origin"
+        },
+        {
+          "title": "Lord Dufferin on Political Aspirations of Indians, 1888 (Speech at the St. Andrew's Dinner, Calcutta, 30 November 1888)",
+          "outlet": "Indian Constitutional Documents, via Internet Archive",
+          "url": "https://archive.org/details/in.ernet.dli.2015.275159",
+          "role": "origin"
+        },
+        {
+          "title": "India—The Indian National Congress—Speech of the Marquess of Dufferin, 6 December 1888",
+          "outlet": "Hansard, UK Parliament",
+          "url": "https://api.parliament.uk/historic-hansard/commons/1888/dec/06/india-the-indian-national-congress",
+          "role": "origin"
+        },
+        {
+          "title": "Young India: An Interpretation and a History of the Nationalist Movement from Within (1916)",
+          "outlet": "Lala Lajpat Rai, via Internet Archive",
+          "url": "https://archive.org/details/youngindiainterpr00lajp",
+          "role": "framing-right"
+        },
+        {
+          "title": "Indian National Congress",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Indian_National_Congress",
+          "role": "context"
+        },
+        {
+          "title": "Womesh Chunder Bonnerjee",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Womesh_Chunder_Bonnerjee",
+          "role": "context"
+        },
+        {
+          "title": "December 28, 1885: Congress holds first meeting, sparks India's quest for freedom",
+          "outlet": "Scroll.in",
+          "url": "https://scroll.in/article/1089611",
+          "role": "context"
+        },
+        {
+          "title": "First meeting session of the Indian National Congress in Bombay, 1885.jpg",
+          "outlet": "Wikimedia Commons (Public Domain)",
+          "url": "https://commons.wikimedia.org/wiki/File:First_meeting_session_of_the_Indian_National_Congress_in_Bombay,_1885.jpg",
+          "role": "image"
+        }
+      ],
+      "path": "dispatches/1885-12-28-first-indian-national-congress-meets-in-bombay/index.md",
+      "words": 966
     },
     {
       "slug": "1814-12-24-britain-and-america-sign-the-treaty-of-ghent",
