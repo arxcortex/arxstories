@@ -1,0 +1,33 @@
+{
+  "layout": "card",
+  "art": "art.jpg",
+  "desk": "ΛRX INTERCEPT",
+  "meta": "29 Dec 1170 · Canterbury",
+  "title": "Four Royal Knights Murder Archbishop Thomas Becket in Canterbury Cathedral",
+  "title_size": 38,
+  "dek": "On 29 December 1170, four knights of King Henry II cut down Archbishop Thomas Becket inside Canterbury Cathedral after a six-year clash over royal courts, church revenues, and appeals to Rome.",
+  "body": "Edward Grim stood beside Becket as four knights struck him down; his own arm was cut by the first sword blow.",
+  "panels": [
+    {
+      "icon": "crown",
+      "label": "Crown Claimed",
+      "text": "Henry II's Constitutions of Clarendon held that accused clerics must answer royal courts, vacant sees belonged to the king's revenue, and appeals stopped at the Crown without royal leave."
+    },
+    {
+      "icon": "scroll",
+      "label": "Becket Answered",
+      "text": "Becket refused to absolve the bishops who crowned the Young King without penance, telling the knights he was ready to die for the name of Jesus and the protection of the church."
+    },
+    {
+      "icon": "scales",
+      "label": "The Stakes",
+      "text": "Henry invoked ancestral custom; Becket invoked church liberty. Beneath both lay courts, vacant-see revenues, and papal appeals. Killing Becket forced Henry to yield at Avranches in 1172."
+    }
+  ],
+  "focus": [
+    702,
+    340
+  ],
+  "grade": "warm",
+  "caption": "Becket Leaves (c. 1220–1240), f. 2r, attributed to Matthew Paris · British Library / Wikimedia Commons (Public Domain)"
+}

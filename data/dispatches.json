@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 61,
+  "count": 62,
   "entries": [
     {
       "slug": "800-12-25-pope-leo-iii-crowns-charlemagne-emperor-of-the-romans",
@@ -5985,6 +5985,107 @@
       ],
       "path": "dispatches/1209-07-22-crusaders-sack-beziers-and-the-cathar-war-begins/index.md",
       "words": 829
+    },
+    {
+      "slug": "1170-12-29-four-knights-murder-thomas-becket-in-canterbury-cathedral",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Four Royal Knights Murder Archbishop Thomas Becket in Canterbury Cathedral",
+      "dek": "On 29 December 1170, four knights of King Henry II cut down Archbishop Thomas Becket inside Canterbury Cathedral after a six-year clash over royal courts, church revenues, and appeals to Rome.",
+      "date": "1170-12-29",
+      "year": 1170,
+      "location": "Canterbury, England",
+      "coords": [
+        51.2798,
+        1.0831
+      ],
+      "severity": 5,
+      "card": "dispatches/1170-12-29-four-knights-murder-thomas-becket-in-canterbury-cathedral/card.png",
+      "art": "dispatches/1170-12-29-four-knights-murder-thomas-becket-in-canterbury-cathedral/art.jpg",
+      "pair": {
+        "left_label": "Crown Claimed",
+        "left": "King Henry II's Constitutions of Clarendon (January 1164) declared that accused clerks must answer the king's justice, that the Crown took the revenues of vacant bishoprics and abbeys, and that ecclesiastical appeals could not proceed past the king to Rome without royal consent.",
+        "right_label": "Becket Answered",
+        "right": "Archbishop Thomas Becket refused to absolve the Archbishop of York and the Bishops of London and Salisbury without penance, telling the four knights in Canterbury Cathedral that he was not a traitor to the king but a priest, ready to embrace death for the name of Jesus and the protection of the church."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Henry II framed the dispute as restoring the ancestral customs and dignities of his grandfather Henry I, while Thomas Becket framed his resistance as defending the liberty of the Church and canonical law. Beneath both claims lay sovereign judicial power, control over episcopal elections and the income of vacant sees, and whether English clergy answered to Westminster or Rome. Murdering Becket inside his cathedral broke Henry's leverage: at Avranches in May 1172 the king renounced customs introduced in his time against the church and conceded appeals to Rome, leaving clerical immunity standing in England until Henry VIII."
+      },
+      "tags": [
+        "thomas-becket",
+        "henry-ii",
+        "canterbury-cathedral",
+        "constitutions-of-clarendon",
+        "church-and-state",
+        "medieval-england",
+        "compromise-of-avranches",
+        "edward-grim",
+        "reginald-fitzurse",
+        "papal-appeals",
+        "clerical-immunity",
+        "religion"
+      ],
+      "sources": [
+        {
+          "title": "Vita S. Thomae, Cantuariensis Archiepiscopi et Martyris (Eyewitness Account of the Murder of Thomas Becket)",
+          "outlet": "Edward Grim, ed. James Robertson (Rolls Series, 1875–1885), via Hanover Historical Texts Collection",
+          "url": "https://history.hanover.edu/courses/excerpts/344grim.html",
+          "role": "origin"
+        },
+        {
+          "title": "Constitutions of Clarendon, 1164 (Stubbs' Charters, p. 135)",
+          "outlet": "Yale Law School Avalon Project (via Internet Archive)",
+          "url": "https://web.archive.org/web/20121022042911/http://avalon.law.yale.edu/medieval/constcla.asp",
+          "role": "origin"
+        },
+        {
+          "title": "Ne in dubium: The Official Record of Henry II's Reconciliation at Avranches, 21 May 1172",
+          "outlet": "Anne Duggan, The English Historical Review (Oxford Academic)",
+          "url": "https://academic.oup.com/ehr/article-abstract/115/462/643/397939",
+          "role": "origin"
+        },
+        {
+          "title": "Who Killed Thomas Becket?",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/who_killed_thomas_becket",
+          "role": "context"
+        },
+        {
+          "title": "Edward Grim",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/edward_grim",
+          "role": "context"
+        },
+        {
+          "title": "St. Thomas Becket",
+          "outlet": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Saint-Thomas-Becket",
+          "role": "context"
+        },
+        {
+          "title": "Compromise of Avranches",
+          "outlet": "Oxford Reference",
+          "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110810104414791",
+          "role": "framing-right"
+        },
+        {
+          "title": "Becket excommunicates the guilty, and meets the kings - Becket Leaves (c. 1220–1240), f. 2r - BL Loan MS 88.jpg",
+          "outlet": "Matthew Paris / British Library, via Wikimedia Commons (Public Domain)",
+          "url": "https://commons.wikimedia.org/wiki/File:Becket_excommunicates_the_guilty,_and_meets_the_kings_-_Becket_Leaves_(c.1220-1240),_f._2r_-_BL_Loan_MS_88.jpg",
+          "role": "image"
+        },
+        {
+          "title": "Martyrdom of Thomas Becket - Psalter (c. 1220), f. 32 - BL Harley MS 5102.jpg",
+          "outlet": "British Library, via Wikimedia Commons (CC0)",
+          "url": "https://commons.wikimedia.org/wiki/File:Martyrdom_of_Thomas_Becket_-_Psalter_(c.1220),_f.32_-_BL_Harley_MS_5102.jpg",
+          "role": "image"
+        }
+      ],
+      "path": "dispatches/1170-12-29-four-knights-murder-thomas-becket-in-canterbury-cathedral/index.md",
+      "words": 1217
     },
     {
       "slug": "1095-al-ghazali-incoherence-of-the-philosophers",
