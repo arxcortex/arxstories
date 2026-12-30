@@ -75,9 +75,9 @@ sources:
     outlet: "Lewis Siegelbaum, Seventeen Moments in Soviet History, Michigan State University"
     url: https://soviethistory.msu.edu/1924/union-treaty/
     role: framing-right
-  - title: "Treaty on the Creation of the Union of Soviet Socialist Republics.jpg"
-    outlet: "Stepan Dudnik, via Wikimedia Commons (Public Domain)"
-    url: https://commons.wikimedia.org/wiki/File:Treaty_on_the_Creation_of_the_Union_of_Soviet_Socialist_Republics.jpg
+  - title: "Declaration and Treaty on the Creation of the USSR-1922-page1.jpg"
+    outlet: "First All-Union Congress of Soviets / State Archive of the Russian Federation, via Wikimedia Commons (Public Domain)"
+    url: https://commons.wikimedia.org/wiki/File:Declaration_and_Treaty_on_the_Creation_of_the_USSR-1922-page1.jpg
     role: image
   - title: "Declaration and Treaty on the Creation of the USSR-1922-page3.jpg"
     outlet: "First All-Union Congress of Soviets / State Archive of the Russian Federation, via Wikimedia Commons (Public Domain)"
@@ -141,9 +141,9 @@ Joseph Stalin described the union as a voluntary pooling of forces for economic 
 - [Union Treaty and Constitution](https://soviethistory.msu.edu/1924/union-treaty/) — Lewis Siegelbaum, Seventeen Moments in Soviet History, Michigan State University
 
 **Images**
-- [Treaty on the Creation of the Union of Soviet Socialist Republics.jpg](https://commons.wikimedia.org/wiki/File:Treaty_on_the_Creation_of_the_Union_of_Soviet_Socialist_Republics.jpg) — Stepan Dudnik, via Wikimedia Commons (Public Domain)
+- [Declaration and Treaty on the Creation of the USSR-1922-page1.jpg](https://commons.wikimedia.org/wiki/File:Declaration_and_Treaty_on_the_Creation_of_the_USSR-1922-page1.jpg) — First All-Union Congress of Soviets / State Archive of the Russian Federation, via Wikimedia Commons (Public Domain)
 - [Declaration and Treaty on the Creation of the USSR-1922-page3.jpg](https://commons.wikimedia.org/wiki/File:Declaration_and_Treaty_on_the_Creation_of_the_USSR-1922-page3.jpg) — First All-Union Congress of Soviets / State Archive of the Russian Federation, via Wikimedia Commons (Public Domain)
 
 *Filed by the ΛRX Intercept desk · arxcortex.io*
 
-*Written on 30 Dec 2026 from the sources above. Art: Stepan Dudnik, Signing of the Treaty on the Formation of the USSR, via Wikimedia Commons (Public Domain). Photo: Declaration and Treaty on the Creation of the USSR, 1922, page 3 with signatures, State Archive of the Russian Federation, via Wikimedia Commons (Public Domain).*
+*Written on 30 Dec 2026 from the sources above. Art: Declaration and Treaty on the Creation of the USSR, 1922, page 1 with the Declaration, State Archive of the Russian Federation, via Wikimedia Commons (Public Domain). Photo: Declaration and Treaty on the Creation of the USSR, 1922, page 3 with signatures, State Archive of the Russian Federation, via Wikimedia Commons (Public Domain).*
