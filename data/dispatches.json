@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 62,
+  "count": 63,
   "entries": [
     {
       "slug": "800-12-25-pope-leo-iii-crowns-charlemagne-emperor-of-the-romans",
@@ -4054,6 +4054,143 @@
       ],
       "path": "dispatches/1956-12-22-britain-and-france-pull-last-troops-from-port-said/index.md",
       "words": 771
+    },
+    {
+      "slug": "1922-12-30-congress-of-soviets-founds-the-ussr",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Congress of Soviets Founds the USSR and Grants Republics a Right to Secede",
+      "dek": "On 30 December 1922, the First All-Union Congress of Soviets in Moscow united four Soviet republics, granting each a formal right to leave while centralizing diplomacy, war and finance.",
+      "date": "1922-12-30",
+      "year": 1922,
+      "location": "Moscow, Soviet Union",
+      "coords": [
+        55.7558,
+        37.6173
+      ],
+      "severity": 5,
+      "card": "dispatches/1922-12-30-congress-of-soviets-founds-the-ussr/card.png",
+      "art": "dispatches/1922-12-30-congress-of-soviets-founds-the-ussr/art.jpg",
+      "pair": {
+        "left_label": "Stalin Proposed",
+        "left": "Joseph Stalin proposed that the independent Soviet republics enter the Russian Socialist Federative Soviet Republic as autonomous republics, arguing that the republics needed to merge control of diplomacy, the military and communications; after the Communist Party leadership chose a federation, Stalin presented the union to the Congress as a means of pooling resources to restore the economy.",
+        "right_label": "Lenin Proposed",
+        "right": "Vladimir Lenin proposed that the Russian republic and the other Soviet republics enter a new federation on an equal basis, arguing that annexing them would feed demands for independence; after the founding Congress, Lenin wrote that the Russian-dominated state apparatus would reduce the right to secede to a mere scrap of paper."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Joseph Stalin described the union as a voluntary pooling of forces for economic recovery and defense, while Vladimir Lenin described a federation as a voluntary association that protected the trust of non-Russian peoples. Beneath both arguments lay control over foreign policy, armed forces, trade, budgets and security, and the question of whether the Communist Party leadership or the republican governments would decide who exercised that control. The Communist Party's Central Committee settled the form of the union before the Congress met; in December 1991, republican leaders returned to the 1922 treaty to declare the union over."
+      },
+      "tags": [
+        "ussr",
+        "soviet-union",
+        "vladimir-lenin",
+        "joseph-stalin",
+        "congress-of-soviets",
+        "autonomization",
+        "georgia",
+        "federalism",
+        "secession",
+        "communist-party",
+        "nationalities",
+        "dissolution-of-the-soviet-union"
+      ],
+      "sources": [
+        {
+          "title": "Declaration of Union and Treaty of Union, December 30, 1922",
+          "outlet": "Russian Information and Review (20 January 1923), via Seventeen Moments in Soviet History, Michigan State University",
+          "url": "https://soviethistory.msu.edu/1921/transcaucasia/transcaucasia-texts/formation-of-the-ussr/",
+          "role": "origin"
+        },
+        {
+          "title": "The Formation of the Union of the Soviet Republics: Report Delivered at the First Congress of Soviets of the U.S.S.R.",
+          "outlet": "J. V. Stalin, Works, Vol. 5, via Marxists Internet Archive",
+          "url": "https://www.marxists.org/reference/archive/stalin/works/1922/12/30.htm",
+          "role": "origin"
+        },
+        {
+          "title": "On the Establishment of the U.S.S.R. (26 September 1922)",
+          "outlet": "V. I. Lenin, Collected Works, Vol. 42, via Marxists Internet Archive",
+          "url": "https://www.marxists.org/archive/lenin/works/1922/sep/26.htm",
+          "role": "origin"
+        },
+        {
+          "title": "The Question of Nationalities or \"Autonomisation\" (30–31 December 1922)",
+          "outlet": "V. I. Lenin, Collected Works, Vol. 36, via Marxists Internet Archive",
+          "url": "https://www.marxists.org/archive/lenin/works/1922/dec/testamnt/autonomy.htm",
+          "role": "origin"
+        },
+        {
+          "title": "The Question of the Union of the Independent National Republics: Interview With a Pravda Correspondent (18 November 1922)",
+          "outlet": "J. V. Stalin, Works, Vol. 5, via Marxists Internet Archive",
+          "url": "https://www.marxists.org/reference/archive/stalin/works/1922/11/18.htm",
+          "role": "origin"
+        },
+        {
+          "title": "First Union Constitution, Second Congress of Soviets (January 1924)",
+          "outlet": "Vestnik TsIK, SNK i STO Soiuza SSR, via Seventeen Moments in Soviet History, Michigan State University",
+          "url": "https://soviethistory.msu.edu/1924/union-treaty/union-treaty-texts/first-union-constitution/",
+          "role": "origin"
+        },
+        {
+          "title": "Agreement on the Creation of a Commonwealth of Independent States (8 December 1991)",
+          "outlet": "The World and Japan Database, Institute for Advanced Studies on Asia, University of Tokyo, and GRIPS",
+          "url": "https://worldjpn.net/documents/texts/docs/19911208.T1E.html",
+          "role": "origin"
+        },
+        {
+          "title": "Protocol of agreement on Commonwealth of Independent States",
+          "outlet": "UPI Archives (21 December 1991)",
+          "url": "https://www.upi.com/Archives/1991/12/21/Protocol-of-agreement-on-Commonwealth-of-Independent-States/3631693291600/",
+          "role": "origin"
+        },
+        {
+          "title": "Alma-Ata Declaration (Alma-Ata, December 21, 1991)",
+          "outlet": "Executive Committee of the CIS",
+          "url": "https://eccis.org/en/page/178",
+          "role": "origin"
+        },
+        {
+          "title": "Treaty on the Creation of the Union of Soviet Socialist Republics",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Treaty_on_the_Creation_of_the_Union_of_Soviet_Socialist_Republics",
+          "role": "context"
+        },
+        {
+          "title": "Transcaucasian Socialist Federative Soviet Republic",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/Transcaucasian_Socialist_Federative_Soviet_Republic",
+          "role": "context"
+        },
+        {
+          "title": "Eleven Republics Sign the Alma-Ata Protocol, Ending the Soviet Union",
+          "outlet": "ΛRX Intercept",
+          "url": "https://arxcortex.github.io/arxstories/dispatches/1991-12-21-eleven-republics-sign-alma-ata-protocol-ending-ussr/",
+          "role": "context"
+        },
+        {
+          "title": "Union Treaty and Constitution",
+          "outlet": "Lewis Siegelbaum, Seventeen Moments in Soviet History, Michigan State University",
+          "url": "https://soviethistory.msu.edu/1924/union-treaty/",
+          "role": "framing-right"
+        },
+        {
+          "title": "Treaty on the Creation of the Union of Soviet Socialist Republics.jpg",
+          "outlet": "Stepan Dudnik, via Wikimedia Commons (Public Domain)",
+          "url": "https://commons.wikimedia.org/wiki/File:Treaty_on_the_Creation_of_the_Union_of_Soviet_Socialist_Republics.jpg",
+          "role": "image"
+        },
+        {
+          "title": "Declaration and Treaty on the Creation of the USSR-1922-page3.jpg",
+          "outlet": "First All-Union Congress of Soviets / State Archive of the Russian Federation, via Wikimedia Commons (Public Domain)",
+          "url": "https://commons.wikimedia.org/wiki/File:Declaration_and_Treaty_on_the_Creation_of_the_USSR-1922-page3.jpg",
+          "role": "image"
+        }
+      ],
+      "path": "dispatches/1922-12-30-congress-of-soviets-founds-the-ussr/index.md",
+      "words": 1608
     },
     {
       "slug": "1913-12-23-wilson-signs-the-federal-reserve-act",
