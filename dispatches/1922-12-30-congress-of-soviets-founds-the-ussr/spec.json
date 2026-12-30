@@ -1,0 +1,33 @@
+{
+  "layout": "card",
+  "art": "art.jpg",
+  "desk": "ΛRX INTERCEPT",
+  "meta": "30 Dec 1922 · Moscow",
+  "title": "Congress of Soviets Founds the USSR and Grants Republics a Right to Secede",
+  "title_size": 38,
+  "dek": "On 30 December 1922, the First All-Union Congress of Soviets in Moscow united four Soviet republics, granting each a formal right to leave while centralizing diplomacy, war and finance.",
+  "body": "Lenin won agreement to a federation of equal republics, then warned that the freedom to secede would be a mere scrap of paper.",
+  "panels": [
+    {
+      "icon": "crown",
+      "label": "Stalin Proposed",
+      "text": "Stalin proposed that the independent republics enter the Russian Federation as autonomous republics and obey decisions of its central authorities."
+    },
+    {
+      "icon": "scroll",
+      "label": "Lenin Proposed",
+      "text": "Lenin proposed a new federation of equal republics, arguing that annexation would give material to those demanding independence."
+    },
+    {
+      "icon": "scales",
+      "label": "The Stakes",
+      "text": "Stalin invoked economic and military unity; Lenin invoked equality among republics. The Communist Party decided who would control armies, diplomacy and budgets."
+    }
+  ],
+  "focus": [
+    398,
+    240
+  ],
+  "grade": "warm",
+  "caption": "Declaration on the Creation of the USSR, 1922, page 1 · State Archive of the Russian Federation (Public Domain)"
+}
