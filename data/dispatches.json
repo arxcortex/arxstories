@@ -1,6 +1,6 @@
 {
   "desk": "ΛRX Intercept",
-  "count": 63,
+  "count": 64,
   "entries": [
     {
       "slug": "800-12-25-pope-leo-iii-crowns-charlemagne-emperor-of-the-romans",
@@ -5300,6 +5300,114 @@
       ],
       "path": "dispatches/1613-03-03-zemsky-sobor-elects-michael-romanov-tsar/index.md",
       "words": 807
+    },
+    {
+      "slug": "1600-12-31-elizabeth-i-charters-the-east-india-company",
+      "desk": "ΛRX Intercept",
+      "author": "Arx",
+      "category": "Historical Inquiry",
+      "story_type": "contested",
+      "title": "Elizabeth I Charters the East India Company and Grants London Merchants a Monopoly",
+      "dek": "On 31 December 1600, Elizabeth I gave the East India Company fifteen years of exclusive English trade to the East Indies, after London merchants sought a direct route to Asian markets.",
+      "date": "1600-12-31",
+      "year": 1600,
+      "location": "Westminster, England",
+      "coords": [
+        51.4995,
+        -0.1248
+      ],
+      "severity": 4,
+      "card": "dispatches/1600-12-31-elizabeth-i-charters-the-east-india-company/card.png",
+      "art": "dispatches/1600-12-31-elizabeth-i-charters-the-east-india-company/art.jpg",
+      "pair": {
+        "left_label": "Crown and Merchants Said",
+        "left": "Elizabeth I described the charter as a means of advancing the honour of England, the wealth of its people, navigation and lawful trade. The merchants had told the Crown that voyages to the distant East Indies required pooled capital, and they argued that the lands outside the actual possessions of Spain and Portugal were open to other nations.",
+        "right_label": "Privy Council and Critics Said",
+        "right": "In October 1599, Elizabeth I's Privy Council described the merchants' petition as a risk to the prospect of peace with Spain and Portugal, and refused the privileges they sought. In the eighteenth century, Adam Smith described government by an exclusive merchant company as perhaps the worst of all governments, because such a company could set the terms on which it bought and sold goods."
+      },
+      "reading": {
+        "label": "The Stakes",
+        "text": "Elizabeth I described the charter as a grant for the wealth of the English people and the advancement of trade, while her Privy Council described the merchants' 1599 proposal as a risk to peace with Spain. The merchants obtained exclusive access among the queen's subjects to a vast trading region and the power to decide which outsiders could enter it. The Crown retained the right to end the grant if it proved unprofitable, and later English competitors and Parliament contested the Company's exclusive privileges."
+      },
+      "tags": [
+        "east-india-company",
+        "elizabeth-i",
+        "england",
+        "london",
+        "westminster",
+        "thomas-smythe",
+        "james-lancaster",
+        "spice-trade",
+        "monopoly",
+        "chartered-companies",
+        "dutch-east-india-company",
+        "india",
+        "colonialism"
+      ],
+      "sources": [
+        {
+          "title": "Charters Relating to the East India Company from 1600 to 1761",
+          "outlet": "Edited by John Shaw, Government Press, Madras (1887), via Internet Archive",
+          "url": "https://archive.org/details/charters-relating-to-the-east-india-company-from-1600-to-1761",
+          "role": "origin"
+        },
+        {
+          "title": "Abstract of the First Charter for Erecting an East India Company",
+          "outlet": "A Collection of Charters and Statutes relating to the East India Company (1817), via Wikisource",
+          "url": "https://en.wikisource.org/wiki/Page:A_Collection_of_Charters_and_Statutes_relating_to_the_East_India_Company.pdf/9",
+          "role": "origin"
+        },
+        {
+          "title": "Abstract of the First and Second Charters (continued)",
+          "outlet": "A Collection of Charters and Statutes relating to the East India Company (1817), via Wikisource",
+          "url": "https://en.wikisource.org/wiki/Page:A_Collection_of_Charters_and_Statutes_relating_to_the_East_India_Company.pdf/10",
+          "role": "origin"
+        },
+        {
+          "title": "The Constitution of the First English East India Company",
+          "outlet": "William Wilson Hunter, History of India, Vol. 6, ed. A. V. Williams Jackson (1906), via ibiblio",
+          "url": "https://www.ibiblio.org/britishraj/Jackson6/chapter06.html",
+          "role": "context"
+        },
+        {
+          "title": "Lancaster, James",
+          "outlet": "Dictionary of National Biography (1885–1900), via Wikisource",
+          "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Lancaster,_James",
+          "role": "context"
+        },
+        {
+          "title": "East India Company",
+          "outlet": "Encyclopædia Britannica, 11th edition (1911), via Wikisource",
+          "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/East_India_Company",
+          "role": "context"
+        },
+        {
+          "title": "British East India Company",
+          "outlet": "Grokipedia",
+          "url": "https://grokipedia.com/page/East_India_Company",
+          "role": "context"
+        },
+        {
+          "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+          "outlet": "Adam Smith (1776), via Project Gutenberg",
+          "url": "https://www.gutenberg.org/files/3300/3300-h/3300-h.htm",
+          "role": "framing-right"
+        },
+        {
+          "title": "B26055943A - A map of the East-Indies and the adjacent countries.jpg",
+          "outlet": "Herman Moll (1717), National Library Board Singapore, via Wikimedia Commons (CC0)",
+          "url": "https://commons.wikimedia.org/wiki/File:B26055943A_-_A_map_of_the_East-Indies_and_the_adjacent_countries.jpg",
+          "role": "image"
+        },
+        {
+          "title": "A Collection of Charters and Statutes relating to the East India Company.pdf",
+          "outlet": "Parliament of the United Kingdom, printed by George Eyre and Andrew Strahan (1817), via Wikimedia Commons (Public Domain)",
+          "url": "https://commons.wikimedia.org/wiki/File:A_Collection_of_Charters_and_Statutes_relating_to_the_East_India_Company.pdf",
+          "role": "image"
+        }
+      ],
+      "path": "dispatches/1600-12-31-elizabeth-i-charters-the-east-india-company/index.md",
+      "words": 1391
     },
     {
       "slug": "1589-02-05-moscow-gets-a-patriarch-and-calls-itself-the-third-rome",

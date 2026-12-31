@@ -1,0 +1,33 @@
+{
+  "layout": "card",
+  "art": "art.jpg",
+  "desk": "ΛRX INTERCEPT",
+  "meta": "31 Dec 1600 · Westminster",
+  "title": "Elizabeth I Charters the East India Company and Grants London Merchants a Monopoly",
+  "title_size": 44,
+  "dek": "A fifteen-year royal monopoly for the East India Company.",
+  "body": "",
+  "panels": [
+    {
+      "icon": "crown",
+      "label": "Crown and Merchants",
+      "text": "Elizabeth I described the charter as advancing the nation's wealth; London merchants argued that distant voyages required pooled capital."
+    },
+    {
+      "icon": "scroll",
+      "label": "Privy Council",
+      "text": "In 1599, the Privy Council described the merchants' plan as a risk to peace with Spain and refused them privileges."
+    },
+    {
+      "icon": "scales",
+      "label": "The Stakes",
+      "text": "The Crown described the grant as trade for the common good and gave one company control over which English traders could enter it."
+    }
+  ],
+  "focus": [
+    960,
+    380
+  ],
+  "grade": "warm",
+  "caption": "Moll map, 1717 (CC0) · Charter abstract, 1817 (PD)"
+}
